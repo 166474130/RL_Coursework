@@ -1,0 +1,3953 @@
+/opt/anaconda3/envs/rl_coursework/lib/python3.10/site-packages/tyro/_parsers.py:365: UserWarning: The field `wandb-entity` is annotated with type `<class 'str'>`, but the default value `None` has type `<class 'NoneType'>`. We'll try to handle this gracefully, but it may cause unexpected behavior.
+  warnings.warn(message)
+
+========== EXPERIMENT CONFIGURATION ==========
+Environment: CartPole-v1
+Delay group: wide
+Training delays: (1, 3, 5)
+Probabilities: (0.25, 0.5, 0.25)
+Seed: 1
+Total timesteps: 200000
+Maximum delay: 8
+Device: cpu
+Observation space: (13,)
+Action space: 2
+global_step=19, episodic_return=[20.], delay=5
+global_step=33, episodic_return=[14.], delay=3
+global_step=45, episodic_return=[12.], delay=1
+global_step=60, episodic_return=[15.], delay=3
+global_step=87, episodic_return=[27.], delay=1
+global_step=99, episodic_return=[12.], delay=1
+global_step=135, episodic_return=[36.], delay=3
+global_step=156, episodic_return=[21.], delay=3
+global_step=169, episodic_return=[13.], delay=3
+global_step=191, episodic_return=[22.], delay=1
+global_step=211, episodic_return=[20.], delay=1
+global_step=240, episodic_return=[29.], delay=3
+global_step=257, episodic_return=[17.], delay=3
+global_step=274, episodic_return=[17.], delay=1
+global_step=308, episodic_return=[34.], delay=1
+global_step=337, episodic_return=[29.], delay=1
+global_step=351, episodic_return=[14.], delay=3
+global_step=370, episodic_return=[19.], delay=3
+global_step=396, episodic_return=[26.], delay=3
+global_step=412, episodic_return=[16.], delay=3
+global_step=463, episodic_return=[51.], delay=3
+global_step=500, episodic_return=[37.], delay=1
+global_step=517, episodic_return=[17.], delay=1
+global_step=529, episodic_return=[12.], delay=5
+global_step=558, episodic_return=[29.], delay=5
+global_step=581, episodic_return=[23.], delay=5
+global_step=593, episodic_return=[12.], delay=5
+global_step=650, episodic_return=[57.], delay=3
+global_step=662, episodic_return=[12.], delay=3
+global_step=722, episodic_return=[60.], delay=3
+global_step=745, episodic_return=[23.], delay=1
+global_step=757, episodic_return=[12.], delay=3
+global_step=772, episodic_return=[15.], delay=1
+global_step=790, episodic_return=[18.], delay=5
+global_step=840, episodic_return=[50.], delay=3
+global_step=853, episodic_return=[13.], delay=1
+global_step=875, episodic_return=[22.], delay=5
+global_step=890, episodic_return=[15.], delay=3
+global_step=913, episodic_return=[23.], delay=3
+global_step=931, episodic_return=[18.], delay=3
+global_step=951, episodic_return=[20.], delay=3
+global_step=962, episodic_return=[11.], delay=5
+global_step=984, episodic_return=[22.], delay=3
+global_step=997, episodic_return=[13.], delay=1
+global_step=1022, episodic_return=[25.], delay=3
+global_step=1070, episodic_return=[48.], delay=1
+global_step=1085, episodic_return=[15.], delay=3
+global_step=1109, episodic_return=[24.], delay=3
+global_step=1125, episodic_return=[16.], delay=1
+global_step=1153, episodic_return=[28.], delay=5
+global_step=1173, episodic_return=[20.], delay=3
+global_step=1204, episodic_return=[31.], delay=5
+global_step=1239, episodic_return=[35.], delay=5
+global_step=1260, episodic_return=[21.], delay=5
+global_step=1285, episodic_return=[25.], delay=1
+global_step=1305, episodic_return=[20.], delay=1
+global_step=1315, episodic_return=[10.], delay=3
+global_step=1337, episodic_return=[22.], delay=3
+global_step=1363, episodic_return=[26.], delay=1
+global_step=1381, episodic_return=[18.], delay=5
+global_step=1393, episodic_return=[12.], delay=3
+global_step=1413, episodic_return=[20.], delay=3
+global_step=1423, episodic_return=[10.], delay=3
+global_step=1438, episodic_return=[15.], delay=1
+global_step=1449, episodic_return=[11.], delay=3
+global_step=1459, episodic_return=[10.], delay=1
+global_step=1470, episodic_return=[11.], delay=1
+global_step=1515, episodic_return=[45.], delay=5
+global_step=1532, episodic_return=[17.], delay=1
+global_step=1544, episodic_return=[12.], delay=5
+global_step=1562, episodic_return=[18.], delay=1
+global_step=1571, episodic_return=[9.], delay=5
+global_step=1608, episodic_return=[37.], delay=1
+global_step=1647, episodic_return=[39.], delay=3
+global_step=1691, episodic_return=[44.], delay=3
+global_step=1710, episodic_return=[19.], delay=3
+global_step=1743, episodic_return=[33.], delay=3
+global_step=1760, episodic_return=[17.], delay=1
+global_step=1777, episodic_return=[17.], delay=3
+global_step=1785, episodic_return=[8.], delay=5
+global_step=1809, episodic_return=[24.], delay=5
+global_step=1858, episodic_return=[49.], delay=3
+global_step=1883, episodic_return=[25.], delay=5
+global_step=1912, episodic_return=[29.], delay=3
+global_step=1937, episodic_return=[25.], delay=3
+global_step=1960, episodic_return=[23.], delay=1
+global_step=1981, episodic_return=[21.], delay=1
+global_step=2013, episodic_return=[32.], delay=3
+global_step=2027, episodic_return=[14.], delay=3
+global_step=2039, episodic_return=[12.], delay=3
+global_step=2053, episodic_return=[14.], delay=5
+global_step=2068, episodic_return=[15.], delay=3
+global_step=2089, episodic_return=[21.], delay=1
+global_step=2119, episodic_return=[30.], delay=1
+global_step=2128, episodic_return=[9.], delay=3
+global_step=2157, episodic_return=[29.], delay=5
+global_step=2183, episodic_return=[26.], delay=3
+global_step=2202, episodic_return=[19.], delay=5
+global_step=2229, episodic_return=[27.], delay=1
+global_step=2242, episodic_return=[13.], delay=1
+global_step=2254, episodic_return=[12.], delay=3
+global_step=2294, episodic_return=[40.], delay=1
+global_step=2306, episodic_return=[12.], delay=3
+global_step=2320, episodic_return=[14.], delay=3
+global_step=2338, episodic_return=[18.], delay=1
+global_step=2353, episodic_return=[15.], delay=3
+global_step=2370, episodic_return=[17.], delay=3
+global_step=2385, episodic_return=[15.], delay=3
+global_step=2407, episodic_return=[22.], delay=1
+global_step=2481, episodic_return=[74.], delay=3
+global_step=2498, episodic_return=[17.], delay=5
+global_step=2523, episodic_return=[25.], delay=5
+global_step=2543, episodic_return=[20.], delay=5
+global_step=2570, episodic_return=[27.], delay=3
+global_step=2593, episodic_return=[23.], delay=3
+global_step=2605, episodic_return=[12.], delay=3
+global_step=2633, episodic_return=[28.], delay=1
+global_step=2687, episodic_return=[54.], delay=5
+global_step=2713, episodic_return=[26.], delay=1
+global_step=2726, episodic_return=[13.], delay=3
+global_step=2741, episodic_return=[15.], delay=3
+global_step=2768, episodic_return=[27.], delay=5
+global_step=2815, episodic_return=[47.], delay=5
+global_step=2824, episodic_return=[9.], delay=3
+global_step=2847, episodic_return=[23.], delay=3
+global_step=2859, episodic_return=[12.], delay=1
+global_step=2869, episodic_return=[10.], delay=5
+global_step=2878, episodic_return=[9.], delay=3
+global_step=2890, episodic_return=[12.], delay=1
+global_step=2910, episodic_return=[20.], delay=3
+global_step=2926, episodic_return=[16.], delay=3
+global_step=2956, episodic_return=[30.], delay=5
+global_step=2971, episodic_return=[15.], delay=3
+global_step=2999, episodic_return=[28.], delay=3
+global_step=3012, episodic_return=[13.], delay=3
+global_step=3027, episodic_return=[15.], delay=3
+global_step=3041, episodic_return=[14.], delay=5
+global_step=3092, episodic_return=[51.], delay=5
+global_step=3106, episodic_return=[14.], delay=3
+global_step=3127, episodic_return=[21.], delay=5
+global_step=3143, episodic_return=[16.], delay=3
+global_step=3154, episodic_return=[11.], delay=1
+global_step=3167, episodic_return=[13.], delay=3
+global_step=3183, episodic_return=[16.], delay=3
+global_step=3214, episodic_return=[31.], delay=3
+global_step=3255, episodic_return=[41.], delay=5
+global_step=3276, episodic_return=[21.], delay=3
+global_step=3323, episodic_return=[47.], delay=3
+global_step=3336, episodic_return=[13.], delay=1
+global_step=3350, episodic_return=[14.], delay=3
+global_step=3380, episodic_return=[30.], delay=5
+global_step=3397, episodic_return=[17.], delay=1
+global_step=3415, episodic_return=[18.], delay=5
+global_step=3468, episodic_return=[53.], delay=5
+global_step=3491, episodic_return=[23.], delay=3
+global_step=3514, episodic_return=[23.], delay=5
+global_step=3524, episodic_return=[10.], delay=3
+global_step=3538, episodic_return=[14.], delay=3
+global_step=3559, episodic_return=[21.], delay=3
+global_step=3605, episodic_return=[46.], delay=5
+global_step=3616, episodic_return=[11.], delay=5
+global_step=3641, episodic_return=[25.], delay=3
+global_step=3656, episodic_return=[15.], delay=1
+global_step=3673, episodic_return=[17.], delay=5
+global_step=3698, episodic_return=[25.], delay=3
+global_step=3729, episodic_return=[31.], delay=1
+global_step=3751, episodic_return=[22.], delay=3
+global_step=3775, episodic_return=[24.], delay=1
+global_step=3793, episodic_return=[18.], delay=5
+global_step=3842, episodic_return=[49.], delay=3
+global_step=3863, episodic_return=[21.], delay=3
+global_step=3927, episodic_return=[64.], delay=1
+global_step=3950, episodic_return=[23.], delay=5
+global_step=3967, episodic_return=[17.], delay=3
+global_step=3988, episodic_return=[21.], delay=3
+global_step=4004, episodic_return=[16.], delay=5
+global_step=4019, episodic_return=[15.], delay=5
+global_step=4040, episodic_return=[21.], delay=1
+global_step=4074, episodic_return=[34.], delay=3
+global_step=4085, episodic_return=[11.], delay=5
+global_step=4098, episodic_return=[13.], delay=3
+global_step=4109, episodic_return=[11.], delay=5
+global_step=4123, episodic_return=[14.], delay=5
+global_step=4157, episodic_return=[34.], delay=3
+global_step=4177, episodic_return=[20.], delay=5
+global_step=4202, episodic_return=[25.], delay=5
+global_step=4214, episodic_return=[12.], delay=3
+global_step=4228, episodic_return=[14.], delay=3
+global_step=4242, episodic_return=[14.], delay=3
+global_step=4267, episodic_return=[25.], delay=5
+global_step=4284, episodic_return=[17.], delay=1
+global_step=4302, episodic_return=[18.], delay=3
+global_step=4321, episodic_return=[19.], delay=5
+global_step=4358, episodic_return=[37.], delay=3
+global_step=4374, episodic_return=[16.], delay=5
+global_step=4399, episodic_return=[25.], delay=3
+global_step=4416, episodic_return=[17.], delay=3
+global_step=4429, episodic_return=[13.], delay=3
+global_step=4445, episodic_return=[16.], delay=1
+global_step=4470, episodic_return=[25.], delay=5
+global_step=4490, episodic_return=[20.], delay=1
+global_step=4532, episodic_return=[42.], delay=3
+global_step=4547, episodic_return=[15.], delay=1
+global_step=4558, episodic_return=[11.], delay=3
+global_step=4572, episodic_return=[14.], delay=3
+global_step=4582, episodic_return=[10.], delay=3
+global_step=4620, episodic_return=[38.], delay=1
+global_step=4634, episodic_return=[14.], delay=1
+global_step=4647, episodic_return=[13.], delay=3
+global_step=4681, episodic_return=[34.], delay=3
+global_step=4693, episodic_return=[12.], delay=3
+global_step=4723, episodic_return=[30.], delay=1
+global_step=4743, episodic_return=[20.], delay=5
+global_step=4760, episodic_return=[17.], delay=5
+global_step=4819, episodic_return=[59.], delay=1
+global_step=4836, episodic_return=[17.], delay=5
+global_step=4853, episodic_return=[17.], delay=3
+global_step=4874, episodic_return=[21.], delay=3
+global_step=4905, episodic_return=[31.], delay=5
+global_step=4920, episodic_return=[15.], delay=5
+global_step=4934, episodic_return=[14.], delay=3
+global_step=4944, episodic_return=[10.], delay=3
+global_step=4964, episodic_return=[20.], delay=3
+global_step=4986, episodic_return=[22.], delay=3
+global_step=5001, episodic_return=[15.], delay=5
+global_step=5013, episodic_return=[12.], delay=3
+global_step=5034, episodic_return=[21.], delay=5
+global_step=5063, episodic_return=[29.], delay=5
+global_step=5115, episodic_return=[52.], delay=5
+global_step=5128, episodic_return=[13.], delay=5
+global_step=5148, episodic_return=[20.], delay=3
+global_step=5166, episodic_return=[18.], delay=1
+global_step=5181, episodic_return=[15.], delay=5
+global_step=5214, episodic_return=[33.], delay=1
+global_step=5235, episodic_return=[21.], delay=5
+global_step=5247, episodic_return=[12.], delay=5
+global_step=5265, episodic_return=[18.], delay=5
+global_step=5317, episodic_return=[52.], delay=5
+global_step=5328, episodic_return=[11.], delay=1
+global_step=5341, episodic_return=[13.], delay=5
+global_step=5359, episodic_return=[18.], delay=5
+global_step=5373, episodic_return=[14.], delay=1
+global_step=5382, episodic_return=[9.], delay=5
+global_step=5400, episodic_return=[18.], delay=1
+global_step=5450, episodic_return=[50.], delay=5
+global_step=5464, episodic_return=[14.], delay=3
+global_step=5501, episodic_return=[37.], delay=1
+global_step=5550, episodic_return=[49.], delay=3
+global_step=5568, episodic_return=[18.], delay=1
+global_step=5629, episodic_return=[61.], delay=5
+global_step=5643, episodic_return=[14.], delay=3
+global_step=5681, episodic_return=[38.], delay=1
+global_step=5704, episodic_return=[23.], delay=1
+global_step=5737, episodic_return=[33.], delay=3
+global_step=5750, episodic_return=[13.], delay=3
+global_step=5761, episodic_return=[11.], delay=5
+global_step=5777, episodic_return=[16.], delay=3
+global_step=5786, episodic_return=[9.], delay=5
+global_step=5825, episodic_return=[39.], delay=1
+global_step=5835, episodic_return=[10.], delay=1
+global_step=5886, episodic_return=[51.], delay=1
+global_step=5931, episodic_return=[45.], delay=3
+global_step=5944, episodic_return=[13.], delay=5
+global_step=5959, episodic_return=[15.], delay=1
+global_step=5981, episodic_return=[22.], delay=5
+global_step=6036, episodic_return=[55.], delay=1
+global_step=6060, episodic_return=[24.], delay=3
+global_step=6074, episodic_return=[14.], delay=3
+global_step=6096, episodic_return=[22.], delay=3
+global_step=6108, episodic_return=[12.], delay=3
+global_step=6161, episodic_return=[53.], delay=5
+global_step=6188, episodic_return=[27.], delay=3
+global_step=6205, episodic_return=[17.], delay=5
+global_step=6222, episodic_return=[17.], delay=3
+global_step=6246, episodic_return=[24.], delay=3
+global_step=6267, episodic_return=[21.], delay=3
+global_step=6285, episodic_return=[18.], delay=3
+global_step=6319, episodic_return=[34.], delay=5
+global_step=6332, episodic_return=[13.], delay=3
+global_step=6349, episodic_return=[17.], delay=5
+global_step=6363, episodic_return=[14.], delay=3
+global_step=6375, episodic_return=[12.], delay=3
+global_step=6393, episodic_return=[18.], delay=1
+global_step=6422, episodic_return=[29.], delay=3
+global_step=6432, episodic_return=[10.], delay=1
+global_step=6451, episodic_return=[19.], delay=5
+global_step=6466, episodic_return=[15.], delay=1
+global_step=6505, episodic_return=[39.], delay=5
+global_step=6517, episodic_return=[12.], delay=3
+global_step=6556, episodic_return=[39.], delay=3
+global_step=6576, episodic_return=[20.], delay=5
+global_step=6597, episodic_return=[21.], delay=1
+global_step=6652, episodic_return=[55.], delay=3
+global_step=6678, episodic_return=[26.], delay=1
+global_step=6700, episodic_return=[22.], delay=3
+global_step=6718, episodic_return=[18.], delay=3
+global_step=6734, episodic_return=[16.], delay=3
+global_step=6774, episodic_return=[40.], delay=3
+global_step=6785, episodic_return=[11.], delay=5
+global_step=6806, episodic_return=[21.], delay=1
+global_step=6824, episodic_return=[18.], delay=3
+global_step=6837, episodic_return=[13.], delay=3
+global_step=6868, episodic_return=[31.], delay=5
+global_step=6884, episodic_return=[16.], delay=5
+global_step=6936, episodic_return=[52.], delay=5
+global_step=6951, episodic_return=[15.], delay=3
+global_step=6968, episodic_return=[17.], delay=3
+global_step=7019, episodic_return=[51.], delay=1
+global_step=7029, episodic_return=[10.], delay=3
+global_step=7054, episodic_return=[25.], delay=3
+global_step=7094, episodic_return=[40.], delay=5
+global_step=7126, episodic_return=[32.], delay=3
+global_step=7138, episodic_return=[12.], delay=5
+global_step=7160, episodic_return=[22.], delay=1
+global_step=7175, episodic_return=[15.], delay=3
+global_step=7197, episodic_return=[22.], delay=3
+global_step=7222, episodic_return=[25.], delay=3
+global_step=7239, episodic_return=[17.], delay=3
+global_step=7263, episodic_return=[24.], delay=5
+global_step=7293, episodic_return=[30.], delay=1
+global_step=7317, episodic_return=[24.], delay=3
+global_step=7334, episodic_return=[17.], delay=1
+global_step=7350, episodic_return=[16.], delay=3
+global_step=7363, episodic_return=[13.], delay=3
+global_step=7382, episodic_return=[19.], delay=1
+global_step=7400, episodic_return=[18.], delay=3
+global_step=7416, episodic_return=[16.], delay=3
+global_step=7430, episodic_return=[14.], delay=5
+global_step=7469, episodic_return=[39.], delay=1
+global_step=7511, episodic_return=[42.], delay=1
+global_step=7560, episodic_return=[49.], delay=5
+global_step=7585, episodic_return=[25.], delay=5
+global_step=7604, episodic_return=[19.], delay=1
+global_step=7624, episodic_return=[20.], delay=3
+global_step=7644, episodic_return=[20.], delay=5
+global_step=7657, episodic_return=[13.], delay=5
+global_step=7675, episodic_return=[18.], delay=3
+global_step=7713, episodic_return=[38.], delay=3
+global_step=7726, episodic_return=[13.], delay=3
+global_step=7750, episodic_return=[24.], delay=3
+global_step=7762, episodic_return=[12.], delay=1
+global_step=7782, episodic_return=[20.], delay=5
+global_step=7798, episodic_return=[16.], delay=5
+global_step=7820, episodic_return=[22.], delay=1
+global_step=7872, episodic_return=[52.], delay=3
+global_step=7889, episodic_return=[17.], delay=5
+global_step=7901, episodic_return=[12.], delay=3
+global_step=7934, episodic_return=[33.], delay=3
+global_step=7967, episodic_return=[33.], delay=3
+global_step=7991, episodic_return=[24.], delay=1
+global_step=8025, episodic_return=[34.], delay=3
+global_step=8034, episodic_return=[9.], delay=1
+global_step=8052, episodic_return=[18.], delay=5
+global_step=8064, episodic_return=[12.], delay=3
+global_step=8086, episodic_return=[22.], delay=5
+global_step=8102, episodic_return=[16.], delay=3
+global_step=8125, episodic_return=[23.], delay=3
+global_step=8158, episodic_return=[33.], delay=3
+global_step=8176, episodic_return=[18.], delay=3
+global_step=8195, episodic_return=[19.], delay=3
+global_step=8206, episodic_return=[11.], delay=3
+global_step=8217, episodic_return=[11.], delay=1
+global_step=8228, episodic_return=[11.], delay=3
+global_step=8264, episodic_return=[36.], delay=1
+global_step=8292, episodic_return=[28.], delay=1
+global_step=8319, episodic_return=[27.], delay=1
+global_step=8330, episodic_return=[11.], delay=3
+global_step=8346, episodic_return=[16.], delay=1
+global_step=8374, episodic_return=[28.], delay=3
+global_step=8389, episodic_return=[15.], delay=3
+global_step=8451, episodic_return=[62.], delay=3
+global_step=8471, episodic_return=[20.], delay=1
+global_step=8483, episodic_return=[12.], delay=3
+global_step=8503, episodic_return=[20.], delay=5
+global_step=8533, episodic_return=[30.], delay=5
+global_step=8555, episodic_return=[22.], delay=3
+global_step=8571, episodic_return=[16.], delay=3
+global_step=8583, episodic_return=[12.], delay=1
+global_step=8599, episodic_return=[16.], delay=3
+global_step=8615, episodic_return=[16.], delay=1
+global_step=8639, episodic_return=[24.], delay=3
+global_step=8656, episodic_return=[17.], delay=5
+global_step=8671, episodic_return=[15.], delay=1
+global_step=8686, episodic_return=[15.], delay=5
+global_step=8775, episodic_return=[89.], delay=3
+global_step=8807, episodic_return=[32.], delay=1
+global_step=8822, episodic_return=[15.], delay=3
+global_step=8869, episodic_return=[47.], delay=5
+global_step=8907, episodic_return=[38.], delay=5
+global_step=8924, episodic_return=[17.], delay=5
+global_step=8946, episodic_return=[22.], delay=3
+global_step=8960, episodic_return=[14.], delay=5
+global_step=8972, episodic_return=[12.], delay=1
+global_step=8987, episodic_return=[15.], delay=3
+global_step=8997, episodic_return=[10.], delay=3
+global_step=9016, episodic_return=[19.], delay=1
+global_step=9028, episodic_return=[12.], delay=3
+global_step=9057, episodic_return=[29.], delay=3
+global_step=9072, episodic_return=[15.], delay=3
+global_step=9085, episodic_return=[13.], delay=3
+global_step=9114, episodic_return=[29.], delay=3
+global_step=9137, episodic_return=[23.], delay=3
+global_step=9155, episodic_return=[18.], delay=3
+global_step=9175, episodic_return=[20.], delay=3
+global_step=9192, episodic_return=[17.], delay=1
+global_step=9224, episodic_return=[32.], delay=1
+global_step=9253, episodic_return=[29.], delay=3
+global_step=9295, episodic_return=[42.], delay=3
+global_step=9343, episodic_return=[48.], delay=3
+global_step=9363, episodic_return=[20.], delay=1
+global_step=9381, episodic_return=[18.], delay=3
+global_step=9395, episodic_return=[14.], delay=3
+global_step=9414, episodic_return=[19.], delay=5
+global_step=9465, episodic_return=[51.], delay=1
+global_step=9482, episodic_return=[17.], delay=5
+global_step=9505, episodic_return=[23.], delay=3
+global_step=9528, episodic_return=[23.], delay=1
+global_step=9559, episodic_return=[31.], delay=3
+global_step=9572, episodic_return=[13.], delay=3
+global_step=9597, episodic_return=[25.], delay=3
+global_step=9623, episodic_return=[26.], delay=3
+global_step=9636, episodic_return=[13.], delay=3
+global_step=9684, episodic_return=[48.], delay=3
+global_step=9703, episodic_return=[19.], delay=5
+global_step=9712, episodic_return=[9.], delay=3
+global_step=9727, episodic_return=[15.], delay=3
+global_step=9760, episodic_return=[33.], delay=3
+global_step=9772, episodic_return=[12.], delay=3
+global_step=9829, episodic_return=[57.], delay=3
+global_step=9860, episodic_return=[31.], delay=5
+global_step=9888, episodic_return=[28.], delay=1
+global_step=9922, episodic_return=[34.], delay=3
+global_step=9943, episodic_return=[21.], delay=3
+global_step=9970, episodic_return=[27.], delay=3
+global_step=9982, episodic_return=[12.], delay=3
+global_step=10017, episodic_return=[35.], delay=1
+global_step=10039, episodic_return=[22.], delay=3
+global_step=10062, episodic_return=[23.], delay=5
+global_step=10074, episodic_return=[12.], delay=3
+SPS: 14882
+global_step=10116, episodic_return=[42.], delay=5
+global_step=10143, episodic_return=[27.], delay=5
+global_step=10200, episodic_return=[57.], delay=3
+SPS: 14778
+global_step=10222, episodic_return=[22.], delay=1
+global_step=10246, episodic_return=[24.], delay=3
+SPS: 14698
+global_step=10315, episodic_return=[69.], delay=3
+global_step=10335, episodic_return=[20.], delay=1
+global_step=10365, episodic_return=[30.], delay=3
+global_step=10379, episodic_return=[14.], delay=3
+SPS: 14607
+global_step=10415, episodic_return=[36.], delay=3
+global_step=10438, episodic_return=[23.], delay=3
+global_step=10460, episodic_return=[22.], delay=3
+global_step=10473, episodic_return=[13.], delay=3
+SPS: 14512
+global_step=10502, episodic_return=[29.], delay=1
+global_step=10527, episodic_return=[25.], delay=3
+global_step=10542, episodic_return=[15.], delay=3
+global_step=10590, episodic_return=[48.], delay=3
+SPS: 14407
+global_step=10604, episodic_return=[14.], delay=1
+global_step=10632, episodic_return=[28.], delay=1
+global_step=10670, episodic_return=[38.], delay=3
+global_step=10693, episodic_return=[23.], delay=3
+SPS: 14311
+global_step=10719, episodic_return=[26.], delay=5
+global_step=10787, episodic_return=[68.], delay=3
+SPS: 14242
+global_step=10805, episodic_return=[18.], delay=3
+global_step=10844, episodic_return=[39.], delay=5
+global_step=10872, episodic_return=[28.], delay=5
+global_step=10896, episodic_return=[24.], delay=3
+SPS: 14153
+global_step=10907, episodic_return=[11.], delay=5
+global_step=10951, episodic_return=[44.], delay=1
+global_step=10961, episodic_return=[10.], delay=1
+SPS: 14072
+global_step=11003, episodic_return=[42.], delay=3
+global_step=11019, episodic_return=[16.], delay=3
+global_step=11031, episodic_return=[12.], delay=3
+global_step=11048, episodic_return=[17.], delay=3
+global_step=11073, episodic_return=[25.], delay=5
+SPS: 13979
+global_step=11110, episodic_return=[37.], delay=3
+global_step=11130, episodic_return=[20.], delay=5
+global_step=11155, episodic_return=[25.], delay=5
+global_step=11172, episodic_return=[17.], delay=5
+SPS: 13900
+global_step=11202, episodic_return=[30.], delay=5
+global_step=11218, episodic_return=[16.], delay=1
+global_step=11239, episodic_return=[21.], delay=3
+global_step=11248, episodic_return=[9.], delay=5
+global_step=11262, episodic_return=[14.], delay=3
+global_step=11276, episodic_return=[14.], delay=1
+SPS: 13812
+global_step=11333, episodic_return=[57.], delay=1
+global_step=11342, episodic_return=[9.], delay=5
+global_step=11366, episodic_return=[24.], delay=3
+global_step=11378, episodic_return=[12.], delay=1
+SPS: 13741
+global_step=11415, episodic_return=[37.], delay=3
+global_step=11429, episodic_return=[14.], delay=5
+global_step=11466, episodic_return=[37.], delay=1
+global_step=11482, episodic_return=[16.], delay=1
+SPS: 13670
+global_step=11513, episodic_return=[31.], delay=1
+global_step=11540, episodic_return=[27.], delay=3
+global_step=11566, episodic_return=[26.], delay=1
+SPS: 13586
+global_step=11646, episodic_return=[80.], delay=1
+SPS: 13497
+global_step=11737, episodic_return=[91.], delay=1
+global_step=11750, episodic_return=[13.], delay=3
+global_step=11771, episodic_return=[21.], delay=5
+global_step=11795, episodic_return=[24.], delay=1
+SPS: 13435
+global_step=11820, episodic_return=[25.], delay=3
+global_step=11831, episodic_return=[11.], delay=1
+global_step=11858, episodic_return=[27.], delay=5
+global_step=11890, episodic_return=[32.], delay=3
+SPS: 13371
+global_step=11902, episodic_return=[12.], delay=3
+global_step=11919, episodic_return=[17.], delay=1
+global_step=11943, episodic_return=[24.], delay=3
+global_step=11953, episodic_return=[10.], delay=3
+global_step=11985, episodic_return=[32.], delay=3
+SPS: 13299
+global_step=12014, episodic_return=[29.], delay=3
+global_step=12031, episodic_return=[17.], delay=3
+global_step=12045, episodic_return=[14.], delay=3
+global_step=12083, episodic_return=[38.], delay=1
+SPS: 13227
+global_step=12101, episodic_return=[18.], delay=3
+global_step=12134, episodic_return=[33.], delay=1
+global_step=12151, episodic_return=[17.], delay=1
+global_step=12164, episodic_return=[13.], delay=1
+global_step=12178, episodic_return=[14.], delay=3
+global_step=12191, episodic_return=[13.], delay=5
+SPS: 13156
+global_step=12208, episodic_return=[17.], delay=1
+global_step=12219, episodic_return=[11.], delay=3
+global_step=12240, episodic_return=[21.], delay=3
+global_step=12255, episodic_return=[15.], delay=3
+global_step=12266, episodic_return=[11.], delay=3
+global_step=12289, episodic_return=[23.], delay=3
+SPS: 13091
+global_step=12309, episodic_return=[20.], delay=5
+global_step=12331, episodic_return=[22.], delay=5
+global_step=12348, episodic_return=[17.], delay=3
+global_step=12370, episodic_return=[22.], delay=5
+global_step=12390, episodic_return=[20.], delay=3
+SPS: 13038
+global_step=12408, episodic_return=[18.], delay=5
+global_step=12419, episodic_return=[11.], delay=1
+global_step=12437, episodic_return=[18.], delay=5
+global_step=12454, episodic_return=[17.], delay=3
+global_step=12463, episodic_return=[9.], delay=3
+global_step=12483, episodic_return=[20.], delay=3
+global_step=12495, episodic_return=[12.], delay=3
+SPS: 12966
+global_step=12517, episodic_return=[22.], delay=1
+global_step=12531, episodic_return=[14.], delay=5
+global_step=12545, episodic_return=[14.], delay=3
+global_step=12557, episodic_return=[12.], delay=3
+global_step=12572, episodic_return=[15.], delay=1
+global_step=12588, episodic_return=[16.], delay=1
+SPS: 12886
+global_step=12619, episodic_return=[31.], delay=5
+global_step=12641, episodic_return=[22.], delay=1
+global_step=12654, episodic_return=[13.], delay=5
+global_step=12673, episodic_return=[19.], delay=5
+global_step=12682, episodic_return=[9.], delay=3
+SPS: 12816
+global_step=12711, episodic_return=[29.], delay=1
+global_step=12731, episodic_return=[20.], delay=3
+global_step=12776, episodic_return=[45.], delay=1
+global_step=12798, episodic_return=[22.], delay=1
+SPS: 12757
+global_step=12819, episodic_return=[21.], delay=1
+global_step=12857, episodic_return=[38.], delay=5
+global_step=12889, episodic_return=[32.], delay=5
+SPS: 12727
+global_step=12943, episodic_return=[54.], delay=3
+global_step=12980, episodic_return=[37.], delay=1
+global_step=12996, episodic_return=[16.], delay=1
+SPS: 12685
+global_step=13013, episodic_return=[17.], delay=3
+global_step=13032, episodic_return=[19.], delay=5
+global_step=13041, episodic_return=[9.], delay=1
+global_step=13082, episodic_return=[41.], delay=1
+SPS: 12607
+global_step=13115, episodic_return=[33.], delay=5
+global_step=13143, episodic_return=[28.], delay=3
+global_step=13165, episodic_return=[22.], delay=5
+global_step=13182, episodic_return=[17.], delay=1
+global_step=13196, episodic_return=[14.], delay=1
+SPS: 12554
+global_step=13222, episodic_return=[26.], delay=3
+global_step=13242, episodic_return=[20.], delay=3
+global_step=13259, episodic_return=[17.], delay=1
+global_step=13278, episodic_return=[19.], delay=3
+global_step=13295, episodic_return=[17.], delay=5
+SPS: 12508
+global_step=13309, episodic_return=[14.], delay=5
+global_step=13364, episodic_return=[55.], delay=3
+SPS: 12479
+global_step=13429, episodic_return=[65.], delay=1
+global_step=13441, episodic_return=[12.], delay=1
+global_step=13456, episodic_return=[15.], delay=5
+global_step=13470, episodic_return=[14.], delay=3
+global_step=13490, episodic_return=[20.], delay=3
+SPS: 12436
+global_step=13510, episodic_return=[20.], delay=1
+global_step=13520, episodic_return=[10.], delay=3
+global_step=13537, episodic_return=[17.], delay=3
+global_step=13547, episodic_return=[10.], delay=3
+global_step=13569, episodic_return=[22.], delay=3
+global_step=13580, episodic_return=[11.], delay=5
+SPS: 12390
+global_step=13615, episodic_return=[35.], delay=3
+global_step=13655, episodic_return=[40.], delay=3
+global_step=13682, episodic_return=[27.], delay=3
+SPS: 12354
+global_step=13719, episodic_return=[37.], delay=1
+global_step=13744, episodic_return=[25.], delay=1
+global_step=13758, episodic_return=[14.], delay=3
+global_step=13793, episodic_return=[35.], delay=1
+SPS: 12312
+global_step=13822, episodic_return=[29.], delay=3
+global_step=13840, episodic_return=[18.], delay=3
+global_step=13885, episodic_return=[45.], delay=5
+global_step=13898, episodic_return=[13.], delay=5
+SPS: 12267
+global_step=13911, episodic_return=[13.], delay=5
+global_step=13921, episodic_return=[10.], delay=3
+global_step=13937, episodic_return=[16.], delay=1
+global_step=13955, episodic_return=[18.], delay=3
+global_step=13993, episodic_return=[38.], delay=5
+SPS: 12224
+global_step=14061, episodic_return=[68.], delay=5
+global_step=14083, episodic_return=[22.], delay=3
+global_step=14097, episodic_return=[14.], delay=3
+SPS: 12193
+global_step=14169, episodic_return=[72.], delay=5
+global_step=14199, episodic_return=[30.], delay=3
+SPS: 12169
+global_step=14223, episodic_return=[24.], delay=3
+global_step=14238, episodic_return=[15.], delay=1
+global_step=14274, episodic_return=[36.], delay=3
+global_step=14292, episodic_return=[18.], delay=1
+SPS: 12134
+global_step=14322, episodic_return=[30.], delay=3
+global_step=14332, episodic_return=[10.], delay=5
+global_step=14372, episodic_return=[40.], delay=3
+SPS: 12101
+global_step=14424, episodic_return=[52.], delay=1
+global_step=14449, episodic_return=[25.], delay=3
+global_step=14463, episodic_return=[14.], delay=3
+global_step=14478, episodic_return=[15.], delay=3
+SPS: 12063
+global_step=14507, episodic_return=[29.], delay=5
+global_step=14521, episodic_return=[14.], delay=3
+global_step=14533, episodic_return=[12.], delay=5
+global_step=14560, episodic_return=[27.], delay=3
+global_step=14582, episodic_return=[22.], delay=3
+SPS: 12014
+global_step=14601, episodic_return=[19.], delay=1
+global_step=14636, episodic_return=[35.], delay=3
+global_step=14650, episodic_return=[14.], delay=3
+global_step=14694, episodic_return=[44.], delay=5
+SPS: 11979
+global_step=14720, episodic_return=[26.], delay=1
+global_step=14757, episodic_return=[37.], delay=5
+global_step=14774, episodic_return=[17.], delay=3
+global_step=14786, episodic_return=[12.], delay=3
+global_step=14799, episodic_return=[13.], delay=1
+SPS: 11942
+global_step=14812, episodic_return=[13.], delay=3
+global_step=14829, episodic_return=[17.], delay=5
+global_step=14840, episodic_return=[11.], delay=1
+global_step=14874, episodic_return=[34.], delay=3
+SPS: 11915
+global_step=14904, episodic_return=[30.], delay=1
+global_step=14928, episodic_return=[24.], delay=5
+global_step=14969, episodic_return=[41.], delay=5
+global_step=14997, episodic_return=[28.], delay=5
+SPS: 11886
+global_step=15021, episodic_return=[24.], delay=5
+global_step=15029, episodic_return=[8.], delay=3
+global_step=15051, episodic_return=[22.], delay=5
+global_step=15064, episodic_return=[13.], delay=3
+global_step=15077, episodic_return=[13.], delay=3
+SPS: 11809
+global_step=15114, episodic_return=[37.], delay=3
+global_step=15136, episodic_return=[22.], delay=3
+global_step=15168, episodic_return=[32.], delay=3
+global_step=15178, episodic_return=[10.], delay=1
+global_step=15194, episodic_return=[16.], delay=1
+SPS: 11777
+global_step=15222, episodic_return=[28.], delay=3
+global_step=15254, episodic_return=[32.], delay=3
+global_step=15273, episodic_return=[19.], delay=3
+global_step=15287, episodic_return=[14.], delay=3
+SPS: 11748
+global_step=15315, episodic_return=[28.], delay=3
+global_step=15329, episodic_return=[14.], delay=3
+global_step=15346, episodic_return=[17.], delay=5
+global_step=15358, episodic_return=[12.], delay=1
+global_step=15377, episodic_return=[19.], delay=3
+global_step=15390, episodic_return=[13.], delay=1
+SPS: 11713
+global_step=15413, episodic_return=[23.], delay=5
+global_step=15460, episodic_return=[47.], delay=5
+global_step=15479, episodic_return=[19.], delay=3
+global_step=15494, episodic_return=[15.], delay=3
+SPS: 11688
+global_step=15518, episodic_return=[24.], delay=3
+global_step=15536, episodic_return=[18.], delay=3
+global_step=15555, episodic_return=[19.], delay=5
+global_step=15593, episodic_return=[38.], delay=3
+SPS: 11656
+global_step=15629, episodic_return=[36.], delay=5
+global_step=15661, episodic_return=[32.], delay=1
+global_step=15690, episodic_return=[29.], delay=5
+SPS: 11632
+global_step=15709, episodic_return=[19.], delay=3
+global_step=15742, episodic_return=[33.], delay=3
+global_step=15762, episodic_return=[20.], delay=1
+global_step=15777, episodic_return=[15.], delay=5
+global_step=15788, episodic_return=[11.], delay=5
+SPS: 11603
+global_step=15801, episodic_return=[13.], delay=3
+global_step=15827, episodic_return=[26.], delay=5
+global_step=15854, episodic_return=[27.], delay=1
+global_step=15869, episodic_return=[15.], delay=1
+global_step=15884, episodic_return=[15.], delay=1
+SPS: 11575
+global_step=15908, episodic_return=[24.], delay=3
+global_step=15925, episodic_return=[17.], delay=1
+global_step=15959, episodic_return=[34.], delay=3
+global_step=15971, episodic_return=[12.], delay=3
+global_step=15987, episodic_return=[16.], delay=5
+SPS: 11546
+global_step=16005, episodic_return=[18.], delay=5
+global_step=16015, episodic_return=[10.], delay=1
+global_step=16033, episodic_return=[18.], delay=5
+global_step=16044, episodic_return=[11.], delay=3
+global_step=16091, episodic_return=[47.], delay=5
+SPS: 11513
+global_step=16109, episodic_return=[18.], delay=5
+global_step=16149, episodic_return=[40.], delay=5
+global_step=16185, episodic_return=[36.], delay=3
+global_step=16196, episodic_return=[11.], delay=5
+SPS: 11487
+global_step=16210, episodic_return=[14.], delay=1
+global_step=16228, episodic_return=[18.], delay=5
+global_step=16244, episodic_return=[16.], delay=3
+global_step=16274, episodic_return=[30.], delay=3
+SPS: 11464
+global_step=16301, episodic_return=[27.], delay=3
+global_step=16318, episodic_return=[17.], delay=3
+global_step=16345, episodic_return=[27.], delay=1
+global_step=16363, episodic_return=[18.], delay=3
+global_step=16382, episodic_return=[19.], delay=3
+global_step=16398, episodic_return=[16.], delay=1
+SPS: 11432
+global_step=16409, episodic_return=[11.], delay=3
+global_step=16423, episodic_return=[14.], delay=1
+global_step=16448, episodic_return=[25.], delay=5
+global_step=16470, episodic_return=[22.], delay=1
+global_step=16496, episodic_return=[26.], delay=3
+SPS: 11409
+global_step=16508, episodic_return=[12.], delay=3
+global_step=16527, episodic_return=[19.], delay=5
+global_step=16572, episodic_return=[45.], delay=3
+SPS: 11391
+global_step=16603, episodic_return=[31.], delay=3
+global_step=16631, episodic_return=[28.], delay=1
+global_step=16640, episodic_return=[9.], delay=1
+global_step=16666, episodic_return=[26.], delay=1
+SPS: 11363
+global_step=16705, episodic_return=[39.], delay=3
+global_step=16720, episodic_return=[15.], delay=5
+global_step=16740, episodic_return=[20.], delay=1
+global_step=16750, episodic_return=[10.], delay=3
+global_step=16777, episodic_return=[27.], delay=3
+global_step=16790, episodic_return=[13.], delay=3
+SPS: 11336
+global_step=16817, episodic_return=[27.], delay=1
+global_step=16829, episodic_return=[12.], delay=3
+global_step=16856, episodic_return=[27.], delay=1
+global_step=16875, episodic_return=[19.], delay=3
+global_step=16892, episodic_return=[17.], delay=1
+SPS: 11310
+global_step=16922, episodic_return=[30.], delay=5
+global_step=16963, episodic_return=[41.], delay=5
+global_step=16977, episodic_return=[14.], delay=3
+global_step=16993, episodic_return=[16.], delay=3
+SPS: 11287
+global_step=17013, episodic_return=[20.], delay=3
+global_step=17027, episodic_return=[14.], delay=1
+global_step=17043, episodic_return=[16.], delay=5
+global_step=17062, episodic_return=[19.], delay=1
+global_step=17073, episodic_return=[11.], delay=3
+global_step=17095, episodic_return=[22.], delay=3
+SPS: 11256
+global_step=17104, episodic_return=[9.], delay=3
+global_step=17127, episodic_return=[23.], delay=5
+global_step=17145, episodic_return=[18.], delay=3
+global_step=17167, episodic_return=[22.], delay=3
+global_step=17180, episodic_return=[13.], delay=5
+SPS: 11230
+global_step=17207, episodic_return=[27.], delay=1
+global_step=17250, episodic_return=[43.], delay=3
+global_step=17267, episodic_return=[17.], delay=1
+global_step=17280, episodic_return=[13.], delay=3
+SPS: 11213
+global_step=17313, episodic_return=[33.], delay=3
+global_step=17338, episodic_return=[25.], delay=3
+global_step=17359, episodic_return=[21.], delay=3
+global_step=17389, episodic_return=[30.], delay=3
+SPS: 11194
+global_step=17433, episodic_return=[44.], delay=1
+global_step=17455, episodic_return=[22.], delay=5
+global_step=17467, episodic_return=[12.], delay=5
+global_step=17482, episodic_return=[15.], delay=3
+SPS: 11172
+global_step=17513, episodic_return=[31.], delay=1
+global_step=17531, episodic_return=[18.], delay=3
+global_step=17557, episodic_return=[26.], delay=3
+global_step=17573, episodic_return=[16.], delay=3
+global_step=17585, episodic_return=[12.], delay=1
+SPS: 11146
+global_step=17603, episodic_return=[18.], delay=1
+global_step=17616, episodic_return=[13.], delay=1
+global_step=17631, episodic_return=[15.], delay=5
+global_step=17641, episodic_return=[10.], delay=3
+global_step=17667, episodic_return=[26.], delay=3
+global_step=17684, episodic_return=[17.], delay=3
+SPS: 11119
+global_step=17713, episodic_return=[29.], delay=3
+global_step=17735, episodic_return=[22.], delay=1
+global_step=17757, episodic_return=[22.], delay=1
+global_step=17769, episodic_return=[12.], delay=3
+global_step=17780, episodic_return=[11.], delay=5
+global_step=17791, episodic_return=[11.], delay=3
+SPS: 11094
+global_step=17802, episodic_return=[11.], delay=1
+global_step=17829, episodic_return=[27.], delay=5
+global_step=17838, episodic_return=[9.], delay=5
+global_step=17867, episodic_return=[29.], delay=1
+global_step=17890, episodic_return=[23.], delay=3
+SPS: 11072
+global_step=17901, episodic_return=[11.], delay=5
+global_step=17922, episodic_return=[21.], delay=3
+global_step=17968, episodic_return=[46.], delay=5
+global_step=17984, episodic_return=[16.], delay=1
+SPS: 11055
+global_step=18003, episodic_return=[19.], delay=3
+global_step=18035, episodic_return=[32.], delay=1
+global_step=18046, episodic_return=[11.], delay=3
+global_step=18086, episodic_return=[40.], delay=5
+SPS: 11035
+global_step=18106, episodic_return=[20.], delay=3
+global_step=18129, episodic_return=[23.], delay=5
+global_step=18181, episodic_return=[52.], delay=3
+SPS: 11021
+global_step=18222, episodic_return=[41.], delay=3
+global_step=18235, episodic_return=[13.], delay=5
+global_step=18256, episodic_return=[21.], delay=5
+global_step=18275, episodic_return=[19.], delay=3
+global_step=18296, episodic_return=[21.], delay=3
+SPS: 11001
+global_step=18307, episodic_return=[11.], delay=1
+global_step=18339, episodic_return=[32.], delay=3
+global_step=18377, episodic_return=[38.], delay=3
+global_step=18398, episodic_return=[21.], delay=3
+SPS: 10986
+global_step=18413, episodic_return=[15.], delay=1
+global_step=18426, episodic_return=[13.], delay=1
+global_step=18444, episodic_return=[18.], delay=3
+SPS: 10971
+global_step=18503, episodic_return=[59.], delay=5
+global_step=18528, episodic_return=[25.], delay=5
+global_step=18539, episodic_return=[11.], delay=3
+global_step=18568, episodic_return=[29.], delay=1
+SPS: 10940
+global_step=18613, episodic_return=[45.], delay=5
+global_step=18649, episodic_return=[36.], delay=5
+global_step=18668, episodic_return=[19.], delay=5
+global_step=18683, episodic_return=[15.], delay=3
+global_step=18700, episodic_return=[17.], delay=3
+SPS: 10918
+global_step=18719, episodic_return=[19.], delay=3
+global_step=18731, episodic_return=[12.], delay=3
+global_step=18760, episodic_return=[29.], delay=5
+global_step=18784, episodic_return=[24.], delay=3
+global_step=18798, episodic_return=[14.], delay=5
+SPS: 10883
+global_step=18817, episodic_return=[19.], delay=3
+global_step=18891, episodic_return=[74.], delay=3
+SPS: 10847
+global_step=18912, episodic_return=[21.], delay=5
+global_step=18928, episodic_return=[16.], delay=3
+global_step=18966, episodic_return=[38.], delay=3
+global_step=18990, episodic_return=[24.], delay=3
+SPS: 10827
+global_step=19019, episodic_return=[29.], delay=3
+global_step=19033, episodic_return=[14.], delay=1
+global_step=19045, episodic_return=[12.], delay=5
+global_step=19056, episodic_return=[11.], delay=3
+global_step=19068, episodic_return=[12.], delay=1
+global_step=19083, episodic_return=[15.], delay=5
+global_step=19100, episodic_return=[17.], delay=3
+SPS: 10795
+global_step=19115, episodic_return=[15.], delay=3
+global_step=19132, episodic_return=[17.], delay=3
+global_step=19149, episodic_return=[17.], delay=1
+global_step=19159, episodic_return=[10.], delay=5
+global_step=19174, episodic_return=[15.], delay=3
+global_step=19198, episodic_return=[24.], delay=1
+SPS: 10771
+global_step=19214, episodic_return=[16.], delay=3
+global_step=19238, episodic_return=[24.], delay=5
+global_step=19259, episodic_return=[21.], delay=1
+global_step=19284, episodic_return=[25.], delay=3
+SPS: 10755
+global_step=19301, episodic_return=[17.], delay=1
+global_step=19321, episodic_return=[20.], delay=3
+global_step=19338, episodic_return=[17.], delay=5
+global_step=19351, episodic_return=[13.], delay=5
+global_step=19362, episodic_return=[11.], delay=5
+SPS: 10734
+global_step=19413, episodic_return=[51.], delay=1
+global_step=19425, episodic_return=[12.], delay=5
+global_step=19447, episodic_return=[22.], delay=5
+global_step=19458, episodic_return=[11.], delay=1
+global_step=19467, episodic_return=[9.], delay=5
+global_step=19482, episodic_return=[15.], delay=3
+global_step=19499, episodic_return=[17.], delay=3
+SPS: 10714
+global_step=19526, episodic_return=[27.], delay=3
+global_step=19544, episodic_return=[18.], delay=5
+global_step=19561, episodic_return=[17.], delay=3
+global_step=19572, episodic_return=[11.], delay=1
+global_step=19582, episodic_return=[10.], delay=3
+SPS: 10695
+global_step=19603, episodic_return=[21.], delay=3
+global_step=19618, episodic_return=[15.], delay=5
+global_step=19640, episodic_return=[22.], delay=1
+global_step=19669, episodic_return=[29.], delay=3
+global_step=19688, episodic_return=[19.], delay=3
+SPS: 10682
+global_step=19724, episodic_return=[36.], delay=3
+global_step=19749, episodic_return=[25.], delay=3
+global_step=19763, episodic_return=[14.], delay=1
+global_step=19799, episodic_return=[36.], delay=3
+SPS: 10669
+global_step=19835, episodic_return=[36.], delay=1
+global_step=19849, episodic_return=[14.], delay=3
+global_step=19867, episodic_return=[18.], delay=3
+SPS: 10659
+global_step=19901, episodic_return=[34.], delay=3
+global_step=19925, episodic_return=[24.], delay=5
+global_step=19944, episodic_return=[19.], delay=5
+global_step=19963, episodic_return=[19.], delay=3
+global_step=19975, episodic_return=[12.], delay=3
+global_step=19984, episodic_return=[9.], delay=1
+SPS: 10639
+global_step=20017, episodic_return=[33.], delay=3
+global_step=20027, episodic_return=[10.], delay=3
+global_step=20063, episodic_return=[36.], delay=5
+global_step=20079, episodic_return=[16.], delay=3
+global_step=20097, episodic_return=[18.], delay=3
+SPS: 10625
+global_step=20119, episodic_return=[22.], delay=3
+global_step=20131, episodic_return=[12.], delay=1
+global_step=20148, episodic_return=[17.], delay=5
+global_step=20176, episodic_return=[28.], delay=3
+SPS: 10610
+global_step=20218, episodic_return=[42.], delay=3
+global_step=20230, episodic_return=[12.], delay=3
+global_step=20265, episodic_return=[35.], delay=5
+global_step=20279, episodic_return=[14.], delay=3
+global_step=20291, episodic_return=[12.], delay=5
+SPS: 10596
+global_step=20307, episodic_return=[16.], delay=5
+global_step=20321, episodic_return=[14.], delay=1
+global_step=20348, episodic_return=[27.], delay=5
+global_step=20373, episodic_return=[25.], delay=1
+SPS: 10580
+global_step=20409, episodic_return=[36.], delay=5
+global_step=20432, episodic_return=[23.], delay=3
+global_step=20449, episodic_return=[17.], delay=1
+global_step=20483, episodic_return=[34.], delay=3
+SPS: 10567
+global_step=20502, episodic_return=[19.], delay=3
+global_step=20518, episodic_return=[16.], delay=1
+global_step=20530, episodic_return=[12.], delay=3
+global_step=20545, episodic_return=[15.], delay=5
+global_step=20556, episodic_return=[11.], delay=3
+global_step=20593, episodic_return=[37.], delay=3
+SPS: 10548
+global_step=20617, episodic_return=[24.], delay=5
+global_step=20632, episodic_return=[15.], delay=3
+global_step=20647, episodic_return=[15.], delay=3
+SPS: 10539
+global_step=20712, episodic_return=[65.], delay=3
+global_step=20748, episodic_return=[36.], delay=5
+global_step=20769, episodic_return=[21.], delay=3
+global_step=20794, episodic_return=[25.], delay=5
+SPS: 10527
+global_step=20805, episodic_return=[11.], delay=3
+global_step=20859, episodic_return=[54.], delay=3
+SPS: 10520
+global_step=20957, episodic_return=[98.], delay=3
+SPS: 10513
+global_step=21020, episodic_return=[63.], delay=1
+global_step=21029, episodic_return=[9.], delay=5
+global_step=21059, episodic_return=[30.], delay=5
+global_step=21083, episodic_return=[24.], delay=3
+SPS: 10503
+global_step=21102, episodic_return=[19.], delay=1
+global_step=21121, episodic_return=[19.], delay=1
+global_step=21144, episodic_return=[23.], delay=5
+global_step=21165, episodic_return=[21.], delay=3
+global_step=21185, episodic_return=[20.], delay=1
+SPS: 10488
+global_step=21205, episodic_return=[20.], delay=3
+global_step=21222, episodic_return=[17.], delay=3
+global_step=21269, episodic_return=[47.], delay=1
+global_step=21287, episodic_return=[18.], delay=1
+global_step=21299, episodic_return=[12.], delay=3
+SPS: 10474
+global_step=21317, episodic_return=[18.], delay=5
+global_step=21331, episodic_return=[14.], delay=3
+global_step=21346, episodic_return=[15.], delay=1
+global_step=21374, episodic_return=[28.], delay=1
+SPS: 10461
+global_step=21403, episodic_return=[29.], delay=5
+global_step=21428, episodic_return=[25.], delay=3
+global_step=21440, episodic_return=[12.], delay=3
+global_step=21452, episodic_return=[12.], delay=3
+global_step=21466, episodic_return=[14.], delay=3
+global_step=21478, episodic_return=[12.], delay=1
+global_step=21488, episodic_return=[10.], delay=1
+SPS: 10443
+global_step=21508, episodic_return=[20.], delay=3
+global_step=21520, episodic_return=[12.], delay=1
+global_step=21548, episodic_return=[28.], delay=3
+global_step=21599, episodic_return=[51.], delay=5
+SPS: 10433
+global_step=21631, episodic_return=[32.], delay=3
+global_step=21656, episodic_return=[25.], delay=1
+global_step=21669, episodic_return=[13.], delay=1
+global_step=21696, episodic_return=[27.], delay=3
+SPS: 10421
+global_step=21706, episodic_return=[10.], delay=3
+global_step=21753, episodic_return=[47.], delay=3
+global_step=21765, episodic_return=[12.], delay=3
+global_step=21778, episodic_return=[13.], delay=3
+SPS: 10409
+global_step=21828, episodic_return=[50.], delay=5
+global_step=21841, episodic_return=[13.], delay=3
+global_step=21851, episodic_return=[10.], delay=3
+global_step=21871, episodic_return=[20.], delay=1
+global_step=21888, episodic_return=[17.], delay=1
+global_step=21898, episodic_return=[10.], delay=3
+SPS: 10394
+global_step=21912, episodic_return=[14.], delay=3
+global_step=21935, episodic_return=[23.], delay=1
+global_step=21971, episodic_return=[36.], delay=3
+global_step=21985, episodic_return=[14.], delay=5
+global_step=21997, episodic_return=[12.], delay=3
+SPS: 10380
+global_step=22018, episodic_return=[21.], delay=1
+global_step=22033, episodic_return=[15.], delay=3
+global_step=22047, episodic_return=[14.], delay=1
+global_step=22060, episodic_return=[13.], delay=3
+global_step=22087, episodic_return=[27.], delay=5
+SPS: 10367
+global_step=22109, episodic_return=[22.], delay=1
+global_step=22132, episodic_return=[23.], delay=3
+global_step=22164, episodic_return=[32.], delay=1
+global_step=22178, episodic_return=[14.], delay=1
+global_step=22198, episodic_return=[20.], delay=3
+SPS: 10354
+global_step=22227, episodic_return=[29.], delay=5
+global_step=22249, episodic_return=[22.], delay=5
+global_step=22286, episodic_return=[37.], delay=3
+SPS: 10346
+global_step=22319, episodic_return=[33.], delay=5
+global_step=22330, episodic_return=[11.], delay=3
+global_step=22355, episodic_return=[25.], delay=5
+global_step=22370, episodic_return=[15.], delay=3
+SPS: 10337
+global_step=22409, episodic_return=[39.], delay=3
+global_step=22434, episodic_return=[25.], delay=3
+global_step=22445, episodic_return=[11.], delay=1
+global_step=22455, episodic_return=[10.], delay=3
+global_step=22472, episodic_return=[17.], delay=1
+global_step=22484, episodic_return=[12.], delay=3
+SPS: 10320
+global_step=22516, episodic_return=[32.], delay=1
+global_step=22537, episodic_return=[21.], delay=1
+global_step=22552, episodic_return=[15.], delay=1
+global_step=22588, episodic_return=[36.], delay=3
+SPS: 10308
+global_step=22602, episodic_return=[14.], delay=5
+global_step=22617, episodic_return=[15.], delay=3
+global_step=22647, episodic_return=[30.], delay=1
+global_step=22668, episodic_return=[21.], delay=1
+global_step=22691, episodic_return=[23.], delay=5
+SPS: 10297
+global_step=22702, episodic_return=[11.], delay=1
+global_step=22738, episodic_return=[36.], delay=3
+global_step=22760, episodic_return=[22.], delay=3
+global_step=22770, episodic_return=[10.], delay=1
+global_step=22799, episodic_return=[29.], delay=3
+SPS: 10288
+global_step=22813, episodic_return=[14.], delay=5
+global_step=22834, episodic_return=[21.], delay=3
+global_step=22859, episodic_return=[25.], delay=3
+global_step=22875, episodic_return=[16.], delay=5
+global_step=22884, episodic_return=[9.], delay=1
+SPS: 10275
+global_step=22907, episodic_return=[23.], delay=3
+global_step=22931, episodic_return=[24.], delay=3
+global_step=22947, episodic_return=[16.], delay=3
+global_step=22976, episodic_return=[29.], delay=5
+global_step=22985, episodic_return=[9.], delay=5
+global_step=23000, episodic_return=[15.], delay=3
+SPS: 10263
+global_step=23015, episodic_return=[15.], delay=1
+global_step=23036, episodic_return=[21.], delay=5
+global_step=23055, episodic_return=[19.], delay=3
+global_step=23083, episodic_return=[28.], delay=5
+SPS: 10250
+global_step=23107, episodic_return=[24.], delay=5
+global_step=23130, episodic_return=[23.], delay=3
+global_step=23159, episodic_return=[29.], delay=3
+global_step=23170, episodic_return=[11.], delay=1
+SPS: 10241
+global_step=23213, episodic_return=[43.], delay=5
+global_step=23238, episodic_return=[25.], delay=1
+global_step=23276, episodic_return=[38.], delay=3
+SPS: 10233
+global_step=23322, episodic_return=[46.], delay=1
+global_step=23334, episodic_return=[12.], delay=3
+global_step=23350, episodic_return=[16.], delay=5
+global_step=23368, episodic_return=[18.], delay=1
+global_step=23382, episodic_return=[14.], delay=3
+global_step=23392, episodic_return=[10.], delay=3
+SPS: 10218
+global_step=23412, episodic_return=[20.], delay=5
+global_step=23424, episodic_return=[12.], delay=3
+global_step=23439, episodic_return=[15.], delay=5
+global_step=23484, episodic_return=[45.], delay=5
+SPS: 10210
+global_step=23504, episodic_return=[20.], delay=3
+global_step=23519, episodic_return=[15.], delay=3
+global_step=23540, episodic_return=[21.], delay=3
+global_step=23556, episodic_return=[16.], delay=3
+global_step=23574, episodic_return=[18.], delay=5
+global_step=23588, episodic_return=[14.], delay=1
+SPS: 10196
+global_step=23604, episodic_return=[16.], delay=3
+global_step=23633, episodic_return=[29.], delay=3
+global_step=23647, episodic_return=[14.], delay=3
+global_step=23684, episodic_return=[37.], delay=1
+global_step=23697, episodic_return=[13.], delay=5
+SPS: 10183
+global_step=23716, episodic_return=[19.], delay=1
+global_step=23736, episodic_return=[20.], delay=3
+global_step=23760, episodic_return=[24.], delay=1
+global_step=23777, episodic_return=[17.], delay=3
+global_step=23795, episodic_return=[18.], delay=5
+SPS: 10173
+global_step=23825, episodic_return=[30.], delay=5
+global_step=23846, episodic_return=[21.], delay=3
+global_step=23858, episodic_return=[12.], delay=3
+global_step=23868, episodic_return=[10.], delay=3
+global_step=23896, episodic_return=[28.], delay=1
+SPS: 10162
+global_step=23919, episodic_return=[23.], delay=3
+global_step=23935, episodic_return=[16.], delay=3
+global_step=23950, episodic_return=[15.], delay=3
+global_step=23967, episodic_return=[17.], delay=1
+global_step=23987, episodic_return=[20.], delay=3
+SPS: 10152
+global_step=24020, episodic_return=[33.], delay=1
+global_step=24038, episodic_return=[18.], delay=5
+global_step=24051, episodic_return=[13.], delay=1
+global_step=24065, episodic_return=[14.], delay=1
+SPS: 10141
+global_step=24105, episodic_return=[40.], delay=3
+global_step=24131, episodic_return=[26.], delay=1
+global_step=24146, episodic_return=[15.], delay=3
+global_step=24170, episodic_return=[24.], delay=3
+SPS: 10133
+global_step=24201, episodic_return=[31.], delay=5
+global_step=24233, episodic_return=[32.], delay=3
+global_step=24255, episodic_return=[22.], delay=3
+global_step=24292, episodic_return=[37.], delay=3
+SPS: 10122
+global_step=24334, episodic_return=[42.], delay=3
+global_step=24349, episodic_return=[15.], delay=3
+global_step=24376, episodic_return=[27.], delay=3
+SPS: 10114
+global_step=24412, episodic_return=[36.], delay=3
+global_step=24432, episodic_return=[20.], delay=3
+global_step=24460, episodic_return=[28.], delay=5
+global_step=24479, episodic_return=[19.], delay=1
+global_step=24497, episodic_return=[18.], delay=1
+SPS: 10103
+global_step=24513, episodic_return=[16.], delay=3
+global_step=24542, episodic_return=[29.], delay=1
+global_step=24561, episodic_return=[19.], delay=3
+global_step=24596, episodic_return=[35.], delay=3
+SPS: 10092
+global_step=24613, episodic_return=[17.], delay=5
+global_step=24629, episodic_return=[16.], delay=3
+global_step=24663, episodic_return=[34.], delay=1
+global_step=24685, episodic_return=[22.], delay=3
+global_step=24700, episodic_return=[15.], delay=5
+SPS: 10081
+global_step=24725, episodic_return=[25.], delay=1
+global_step=24749, episodic_return=[24.], delay=3
+global_step=24769, episodic_return=[20.], delay=3
+global_step=24794, episodic_return=[25.], delay=3
+SPS: 10073
+global_step=24806, episodic_return=[12.], delay=1
+global_step=24818, episodic_return=[12.], delay=3
+global_step=24881, episodic_return=[63.], delay=3
+SPS: 10062
+global_step=24909, episodic_return=[28.], delay=3
+global_step=24930, episodic_return=[21.], delay=1
+SPS: 10053
+global_step=25010, episodic_return=[80.], delay=5
+global_step=25027, episodic_return=[17.], delay=1
+global_step=25058, episodic_return=[31.], delay=5
+global_step=25069, episodic_return=[11.], delay=3
+SPS: 10037
+global_step=25103, episodic_return=[34.], delay=3
+global_step=25122, episodic_return=[19.], delay=3
+global_step=25139, episodic_return=[17.], delay=1
+global_step=25153, episodic_return=[14.], delay=3
+global_step=25179, episodic_return=[26.], delay=1
+SPS: 10019
+global_step=25215, episodic_return=[36.], delay=5
+global_step=25237, episodic_return=[22.], delay=5
+global_step=25252, episodic_return=[15.], delay=1
+SPS: 10006
+global_step=25302, episodic_return=[50.], delay=5
+global_step=25331, episodic_return=[29.], delay=3
+global_step=25360, episodic_return=[29.], delay=3
+SPS: 9998
+global_step=25454, episodic_return=[94.], delay=1
+global_step=25486, episodic_return=[32.], delay=3
+SPS: 9990
+global_step=25511, episodic_return=[25.], delay=5
+global_step=25559, episodic_return=[48.], delay=5
+global_step=25577, episodic_return=[18.], delay=3
+SPS: 9981
+global_step=25608, episodic_return=[31.], delay=3
+global_step=25654, episodic_return=[46.], delay=3
+SPS: 9971
+global_step=25704, episodic_return=[50.], delay=5
+global_step=25745, episodic_return=[41.], delay=3
+global_step=25774, episodic_return=[29.], delay=3
+global_step=25783, episodic_return=[9.], delay=3
+SPS: 9958
+global_step=25848, episodic_return=[65.], delay=5
+global_step=25875, episodic_return=[27.], delay=3
+global_step=25896, episodic_return=[21.], delay=5
+SPS: 9936
+global_step=25928, episodic_return=[32.], delay=1
+global_step=25960, episodic_return=[32.], delay=1
+global_step=25986, episodic_return=[26.], delay=1
+SPS: 9918
+global_step=26016, episodic_return=[30.], delay=1
+global_step=26048, episodic_return=[32.], delay=3
+global_step=26091, episodic_return=[43.], delay=1
+SPS: 9906
+global_step=26166, episodic_return=[75.], delay=1
+SPS: 9893
+global_step=26225, episodic_return=[59.], delay=5
+global_step=26249, episodic_return=[24.], delay=3
+global_step=26269, episodic_return=[20.], delay=1
+global_step=26288, episodic_return=[19.], delay=3
+SPS: 9878
+global_step=26309, episodic_return=[21.], delay=5
+global_step=26333, episodic_return=[24.], delay=3
+global_step=26346, episodic_return=[13.], delay=1
+global_step=26365, episodic_return=[19.], delay=3
+global_step=26383, episodic_return=[18.], delay=1
+SPS: 9865
+global_step=26434, episodic_return=[51.], delay=3
+global_step=26449, episodic_return=[15.], delay=1
+global_step=26462, episodic_return=[13.], delay=5
+global_step=26489, episodic_return=[27.], delay=1
+SPS: 9854
+global_step=26504, episodic_return=[15.], delay=3
+global_step=26529, episodic_return=[25.], delay=3
+global_step=26547, episodic_return=[18.], delay=3
+global_step=26568, episodic_return=[21.], delay=5
+global_step=26593, episodic_return=[25.], delay=1
+SPS: 9839
+global_step=26610, episodic_return=[17.], delay=3
+global_step=26650, episodic_return=[40.], delay=3
+global_step=26663, episodic_return=[13.], delay=3
+global_step=26675, episodic_return=[12.], delay=3
+SPS: 9831
+global_step=26705, episodic_return=[30.], delay=1
+global_step=26718, episodic_return=[13.], delay=3
+global_step=26745, episodic_return=[27.], delay=5
+global_step=26778, episodic_return=[33.], delay=3
+SPS: 9820
+global_step=26865, episodic_return=[87.], delay=1
+global_step=26882, episodic_return=[17.], delay=5
+global_step=26897, episodic_return=[15.], delay=3
+SPS: 9811
+global_step=26912, episodic_return=[15.], delay=3
+global_step=26928, episodic_return=[16.], delay=1
+global_step=26967, episodic_return=[39.], delay=3
+global_step=26998, episodic_return=[31.], delay=1
+SPS: 9798
+global_step=27024, episodic_return=[26.], delay=3
+global_step=27047, episodic_return=[23.], delay=1
+global_step=27099, episodic_return=[52.], delay=3
+SPS: 9788
+global_step=27127, episodic_return=[28.], delay=3
+global_step=27141, episodic_return=[14.], delay=3
+global_step=27157, episodic_return=[16.], delay=5
+SPS: 9779
+global_step=27201, episodic_return=[44.], delay=1
+global_step=27288, episodic_return=[87.], delay=3
+SPS: 9773
+global_step=27310, episodic_return=[22.], delay=3
+global_step=27324, episodic_return=[14.], delay=1
+global_step=27353, episodic_return=[29.], delay=3
+global_step=27387, episodic_return=[34.], delay=5
+SPS: 9765
+global_step=27411, episodic_return=[24.], delay=1
+global_step=27423, episodic_return=[12.], delay=3
+global_step=27471, episodic_return=[48.], delay=5
+SPS: 9756
+global_step=27533, episodic_return=[62.], delay=3
+global_step=27562, episodic_return=[29.], delay=3
+SPS: 9749
+global_step=27622, episodic_return=[60.], delay=3
+global_step=27655, episodic_return=[33.], delay=1
+global_step=27670, episodic_return=[15.], delay=5
+global_step=27681, episodic_return=[11.], delay=3
+SPS: 9740
+global_step=27705, episodic_return=[24.], delay=3
+global_step=27764, episodic_return=[59.], delay=3
+SPS: 9732
+global_step=27811, episodic_return=[47.], delay=5
+global_step=27854, episodic_return=[43.], delay=3
+SPS: 9725
+global_step=27917, episodic_return=[63.], delay=5
+global_step=27942, episodic_return=[25.], delay=3
+global_step=27954, episodic_return=[12.], delay=1
+global_step=27986, episodic_return=[32.], delay=1
+SPS: 9716
+global_step=28006, episodic_return=[20.], delay=5
+global_step=28060, episodic_return=[54.], delay=5
+SPS: 9710
+global_step=28101, episodic_return=[41.], delay=1
+global_step=28130, episodic_return=[29.], delay=3
+global_step=28162, episodic_return=[32.], delay=5
+global_step=28190, episodic_return=[28.], delay=3
+SPS: 9702
+global_step=28226, episodic_return=[36.], delay=1
+global_step=28238, episodic_return=[12.], delay=3
+global_step=28256, episodic_return=[18.], delay=3
+global_step=28281, episodic_return=[25.], delay=3
+SPS: 9693
+global_step=28321, episodic_return=[40.], delay=3
+global_step=28348, episodic_return=[27.], delay=3
+SPS: 9686
+global_step=28404, episodic_return=[56.], delay=5
+global_step=28438, episodic_return=[34.], delay=3
+global_step=28467, episodic_return=[29.], delay=3
+global_step=28490, episodic_return=[23.], delay=5
+SPS: 9675
+global_step=28567, episodic_return=[77.], delay=5
+SPS: 9669
+global_step=28626, episodic_return=[59.], delay=3
+global_step=28668, episodic_return=[42.], delay=1
+global_step=28683, episodic_return=[15.], delay=5
+SPS: 9660
+global_step=28717, episodic_return=[34.], delay=5
+global_step=28751, episodic_return=[34.], delay=3
+global_step=28774, episodic_return=[23.], delay=5
+SPS: 9650
+global_step=28806, episodic_return=[32.], delay=1
+global_step=28818, episodic_return=[12.], delay=3
+global_step=28840, episodic_return=[22.], delay=5
+global_step=28881, episodic_return=[41.], delay=5
+global_step=28896, episodic_return=[15.], delay=3
+SPS: 9639
+global_step=28918, episodic_return=[22.], delay=1
+global_step=28980, episodic_return=[62.], delay=3
+SPS: 9632
+global_step=29017, episodic_return=[37.], delay=3
+global_step=29051, episodic_return=[34.], delay=3
+global_step=29076, episodic_return=[25.], delay=5
+SPS: 9621
+global_step=29113, episodic_return=[37.], delay=3
+global_step=29162, episodic_return=[49.], delay=3
+global_step=29189, episodic_return=[27.], delay=1
+SPS: 9612
+global_step=29228, episodic_return=[39.], delay=5
+global_step=29271, episodic_return=[43.], delay=1
+global_step=29284, episodic_return=[13.], delay=3
+SPS: 9604
+global_step=29319, episodic_return=[35.], delay=1
+SPS: 9602
+global_step=29410, episodic_return=[91.], delay=3
+global_step=29442, episodic_return=[32.], delay=5
+SPS: 9595
+global_step=29501, episodic_return=[59.], delay=3
+global_step=29549, episodic_return=[48.], delay=5
+global_step=29580, episodic_return=[31.], delay=3
+SPS: 9588
+global_step=29667, episodic_return=[87.], delay=1
+global_step=29693, episodic_return=[26.], delay=1
+SPS: 9582
+global_step=29756, episodic_return=[63.], delay=5
+SPS: 9578
+global_step=29806, episodic_return=[50.], delay=3
+global_step=29815, episodic_return=[9.], delay=5
+global_step=29852, episodic_return=[37.], delay=3
+global_step=29888, episodic_return=[36.], delay=1
+SPS: 9568
+global_step=29911, episodic_return=[23.], delay=3
+global_step=29940, episodic_return=[29.], delay=1
+SPS: 9562
+global_step=30007, episodic_return=[67.], delay=3
+global_step=30070, episodic_return=[63.], delay=1
+global_step=30096, episodic_return=[26.], delay=3
+SPS: 9554
+global_step=30143, episodic_return=[47.], delay=3
+global_step=30185, episodic_return=[42.], delay=3
+SPS: 9548
+global_step=30244, episodic_return=[59.], delay=3
+global_step=30267, episodic_return=[23.], delay=3
+global_step=30290, episodic_return=[23.], delay=1
+SPS: 9540
+global_step=30330, episodic_return=[40.], delay=3
+SPS: 9535
+global_step=30425, episodic_return=[95.], delay=5
+global_step=30474, episodic_return=[49.], delay=5
+SPS: 9530
+global_step=30509, episodic_return=[35.], delay=3
+global_step=30530, episodic_return=[21.], delay=1
+global_step=30566, episodic_return=[36.], delay=1
+SPS: 9521
+global_step=30617, episodic_return=[51.], delay=5
+global_step=30651, episodic_return=[34.], delay=1
+global_step=30681, episodic_return=[30.], delay=3
+SPS: 9512
+global_step=30749, episodic_return=[68.], delay=3
+global_step=30777, episodic_return=[28.], delay=3
+SPS: 9508
+global_step=30882, episodic_return=[105.], delay=3
+SPS: 9502
+global_step=30902, episodic_return=[20.], delay=5
+global_step=30933, episodic_return=[31.], delay=3
+global_step=30946, episodic_return=[13.], delay=3
+global_step=30956, episodic_return=[10.], delay=3
+SPS: 9493
+global_step=31008, episodic_return=[52.], delay=1
+global_step=31029, episodic_return=[21.], delay=3
+SPS: 9487
+global_step=31115, episodic_return=[86.], delay=3
+global_step=31137, episodic_return=[22.], delay=1
+global_step=31170, episodic_return=[33.], delay=1
+global_step=31183, episodic_return=[13.], delay=3
+SPS: 9478
+global_step=31216, episodic_return=[33.], delay=3
+global_step=31261, episodic_return=[45.], delay=3
+global_step=31290, episodic_return=[29.], delay=3
+SPS: 9472
+global_step=31306, episodic_return=[16.], delay=5
+global_step=31387, episodic_return=[81.], delay=3
+SPS: 9466
+global_step=31458, episodic_return=[71.], delay=3
+SPS: 9461
+global_step=31530, episodic_return=[72.], delay=1
+global_step=31556, episodic_return=[26.], delay=1
+global_step=31570, episodic_return=[14.], delay=1
+global_step=31582, episodic_return=[12.], delay=1
+SPS: 9452
+global_step=31619, episodic_return=[37.], delay=1
+global_step=31666, episodic_return=[47.], delay=1
+SPS: 9446
+global_step=31702, episodic_return=[36.], delay=3
+global_step=31752, episodic_return=[50.], delay=5
+global_step=31761, episodic_return=[9.], delay=1
+SPS: 9439
+global_step=31860, episodic_return=[99.], delay=3
+global_step=31897, episodic_return=[37.], delay=1
+SPS: 9433
+global_step=31932, episodic_return=[35.], delay=5
+global_step=31987, episodic_return=[55.], delay=1
+SPS: 9428
+global_step=32012, episodic_return=[25.], delay=3
+global_step=32023, episodic_return=[11.], delay=5
+global_step=32055, episodic_return=[32.], delay=3
+SPS: 9421
+global_step=32126, episodic_return=[71.], delay=3
+SPS: 9417
+global_step=32212, episodic_return=[86.], delay=3
+global_step=32225, episodic_return=[13.], delay=5
+global_step=32243, episodic_return=[18.], delay=1
+global_step=32273, episodic_return=[30.], delay=1
+global_step=32299, episodic_return=[26.], delay=3
+SPS: 9407
+global_step=32326, episodic_return=[27.], delay=3
+global_step=32375, episodic_return=[49.], delay=3
+SPS: 9400
+global_step=32413, episodic_return=[38.], delay=5
+global_step=32456, episodic_return=[43.], delay=3
+global_step=32476, episodic_return=[20.], delay=1
+SPS: 9392
+global_step=32506, episodic_return=[30.], delay=3
+global_step=32529, episodic_return=[23.], delay=5
+global_step=32545, episodic_return=[16.], delay=3
+global_step=32559, episodic_return=[14.], delay=5
+SPS: 9385
+global_step=32615, episodic_return=[56.], delay=3
+global_step=32648, episodic_return=[33.], delay=3
+global_step=32672, episodic_return=[24.], delay=5
+SPS: 9377
+global_step=32719, episodic_return=[47.], delay=5
+global_step=32785, episodic_return=[66.], delay=3
+global_step=32794, episodic_return=[9.], delay=1
+SPS: 9371
+global_step=32833, episodic_return=[39.], delay=1
+global_step=32874, episodic_return=[41.], delay=1
+global_step=32891, episodic_return=[17.], delay=5
+SPS: 9363
+global_step=32909, episodic_return=[18.], delay=5
+global_step=32927, episodic_return=[18.], delay=3
+global_step=32953, episodic_return=[26.], delay=5
+SPS: 9356
+global_step=33028, episodic_return=[75.], delay=3
+global_step=33097, episodic_return=[69.], delay=1
+SPS: 9350
+global_step=33170, episodic_return=[73.], delay=1
+SPS: 9344
+global_step=33271, episodic_return=[101.], delay=1
+SPS: 9338
+global_step=33363, episodic_return=[92.], delay=1
+global_step=33396, episodic_return=[33.], delay=1
+SPS: 9333
+global_step=33425, episodic_return=[29.], delay=5
+SPS: 9329
+global_step=33503, episodic_return=[78.], delay=3
+global_step=33562, episodic_return=[59.], delay=1
+SPS: 9325
+global_step=33676, episodic_return=[114.], delay=5
+SPS: 9321
+global_step=33709, episodic_return=[33.], delay=3
+global_step=33764, episodic_return=[55.], delay=5
+global_step=33784, episodic_return=[20.], delay=5
+SPS: 9315
+global_step=33880, episodic_return=[96.], delay=3
+SPS: 9311
+global_step=33906, episodic_return=[26.], delay=3
+SPS: 9307
+global_step=34001, episodic_return=[95.], delay=5
+global_step=34100, episodic_return=[99.], delay=1
+SPS: 9303
+global_step=34112, episodic_return=[12.], delay=5
+global_step=34140, episodic_return=[28.], delay=3
+global_step=34151, episodic_return=[11.], delay=3
+SPS: 9296
+global_step=34203, episodic_return=[52.], delay=1
+global_step=34287, episodic_return=[84.], delay=3
+global_step=34300, episodic_return=[13.], delay=5
+SPS: 9291
+global_step=34357, episodic_return=[57.], delay=3
+SPS: 9286
+global_step=34408, episodic_return=[51.], delay=3
+global_step=34446, episodic_return=[38.], delay=1
+SPS: 9281
+global_step=34572, episodic_return=[126.], delay=3
+SPS: 9275
+global_step=34607, episodic_return=[35.], delay=5
+global_step=34638, episodic_return=[31.], delay=5
+global_step=34683, episodic_return=[45.], delay=3
+global_step=34697, episodic_return=[14.], delay=5
+SPS: 9266
+global_step=34744, episodic_return=[47.], delay=3
+global_step=34765, episodic_return=[21.], delay=5
+SPS: 9262
+global_step=34808, episodic_return=[43.], delay=5
+SPS: 9256
+global_step=34903, episodic_return=[95.], delay=3
+global_step=34994, episodic_return=[91.], delay=3
+SPS: 9251
+global_step=35028, episodic_return=[34.], delay=5
+SPS: 9246
+global_step=35108, episodic_return=[80.], delay=3
+global_step=35147, episodic_return=[39.], delay=1
+global_step=35197, episodic_return=[50.], delay=5
+SPS: 9240
+global_step=35207, episodic_return=[10.], delay=5
+SPS: 9238
+global_step=35381, episodic_return=[174.], delay=1
+SPS: 9233
+global_step=35405, episodic_return=[24.], delay=3
+global_step=35455, episodic_return=[50.], delay=3
+SPS: 9227
+global_step=35527, episodic_return=[72.], delay=1
+SPS: 9224
+global_step=35653, episodic_return=[126.], delay=5
+global_step=35698, episodic_return=[45.], delay=1
+SPS: 9219
+global_step=35774, episodic_return=[76.], delay=1
+global_step=35792, episodic_return=[18.], delay=3
+SPS: 9214
+global_step=35807, episodic_return=[15.], delay=1
+global_step=35862, episodic_return=[55.], delay=3
+SPS: 9209
+global_step=35907, episodic_return=[45.], delay=3
+global_step=35935, episodic_return=[28.], delay=5
+global_step=35947, episodic_return=[12.], delay=5
+global_step=35978, episodic_return=[31.], delay=3
+SPS: 9201
+global_step=36022, episodic_return=[44.], delay=3
+global_step=36045, episodic_return=[23.], delay=1
+global_step=36086, episodic_return=[41.], delay=5
+SPS: 9195
+global_step=36122, episodic_return=[36.], delay=1
+global_step=36140, episodic_return=[18.], delay=1
+SPS: 9190
+global_step=36209, episodic_return=[69.], delay=1
+global_step=36222, episodic_return=[13.], delay=3
+global_step=36296, episodic_return=[74.], delay=3
+SPS: 9185
+global_step=36387, episodic_return=[91.], delay=5
+SPS: 9179
+global_step=36443, episodic_return=[56.], delay=3
+global_step=36470, episodic_return=[27.], delay=3
+SPS: 9174
+global_step=36506, episodic_return=[36.], delay=3
+global_step=36576, episodic_return=[70.], delay=3
+SPS: 9169
+global_step=36624, episodic_return=[48.], delay=1
+global_step=36645, episodic_return=[21.], delay=3
+global_step=36676, episodic_return=[31.], delay=3
+SPS: 9163
+global_step=36713, episodic_return=[37.], delay=1
+global_step=36734, episodic_return=[21.], delay=3
+global_step=36753, episodic_return=[19.], delay=5
+SPS: 9156
+global_step=36805, episodic_return=[52.], delay=3
+global_step=36850, episodic_return=[45.], delay=5
+global_step=36887, episodic_return=[37.], delay=3
+SPS: 9150
+global_step=36926, episodic_return=[39.], delay=3
+global_step=36936, episodic_return=[10.], delay=5
+global_step=36984, episodic_return=[48.], delay=3
+global_step=36998, episodic_return=[14.], delay=3
+SPS: 9144
+global_step=37045, episodic_return=[47.], delay=3
+SPS: 9140
+global_step=37107, episodic_return=[62.], delay=5
+global_step=37140, episodic_return=[33.], delay=3
+global_step=37183, episodic_return=[43.], delay=5
+SPS: 9133
+global_step=37217, episodic_return=[34.], delay=3
+global_step=37278, episodic_return=[61.], delay=5
+SPS: 9127
+global_step=37360, episodic_return=[82.], delay=1
+SPS: 9122
+global_step=37408, episodic_return=[48.], delay=3
+global_step=37431, episodic_return=[23.], delay=5
+global_step=37458, episodic_return=[27.], delay=1
+global_step=37482, episodic_return=[24.], delay=5
+global_step=37499, episodic_return=[17.], delay=3
+SPS: 9115
+global_step=37515, episodic_return=[16.], delay=3
+global_step=37537, episodic_return=[22.], delay=3
+global_step=37566, episodic_return=[29.], delay=3
+SPS: 9109
+global_step=37617, episodic_return=[51.], delay=1
+global_step=37654, episodic_return=[37.], delay=5
+global_step=37693, episodic_return=[39.], delay=3
+SPS: 9097
+SPS: 9091
+global_step=37810, episodic_return=[117.], delay=3
+global_step=37863, episodic_return=[53.], delay=3
+SPS: 9085
+global_step=37960, episodic_return=[97.], delay=1
+global_step=37968, episodic_return=[8.], delay=5
+global_step=37988, episodic_return=[20.], delay=5
+SPS: 9078
+global_step=38011, episodic_return=[23.], delay=3
+global_step=38057, episodic_return=[46.], delay=3
+SPS: 9071
+global_step=38117, episodic_return=[60.], delay=3
+global_step=38146, episodic_return=[29.], delay=3
+global_step=38164, episodic_return=[18.], delay=3
+global_step=38185, episodic_return=[21.], delay=1
+SPS: 9065
+global_step=38219, episodic_return=[34.], delay=1
+global_step=38242, episodic_return=[23.], delay=1
+SPS: 9059
+global_step=38323, episodic_return=[81.], delay=3
+global_step=38356, episodic_return=[33.], delay=3
+global_step=38377, episodic_return=[21.], delay=3
+SPS: 9055
+global_step=38454, episodic_return=[77.], delay=1
+global_step=38473, episodic_return=[19.], delay=3
+SPS: 9049
+global_step=38514, episodic_return=[41.], delay=1
+global_step=38600, episodic_return=[86.], delay=5
+SPS: 9045
+global_step=38630, episodic_return=[30.], delay=5
+global_step=38665, episodic_return=[35.], delay=1
+global_step=38676, episodic_return=[11.], delay=5
+global_step=38695, episodic_return=[19.], delay=1
+SPS: 9036
+global_step=38721, episodic_return=[26.], delay=3
+global_step=38755, episodic_return=[34.], delay=5
+global_step=38768, episodic_return=[13.], delay=5
+SPS: 9030
+global_step=38804, episodic_return=[36.], delay=5
+global_step=38852, episodic_return=[48.], delay=5
+global_step=38884, episodic_return=[32.], delay=1
+global_step=38900, episodic_return=[16.], delay=3
+SPS: 9021
+global_step=38951, episodic_return=[51.], delay=3
+global_step=38970, episodic_return=[19.], delay=3
+SPS: 9017
+global_step=39017, episodic_return=[47.], delay=3
+global_step=39027, episodic_return=[10.], delay=3
+global_step=39080, episodic_return=[53.], delay=3
+SPS: 9009
+global_step=39124, episodic_return=[44.], delay=1
+global_step=39140, episodic_return=[16.], delay=3
+global_step=39196, episodic_return=[56.], delay=5
+SPS: 9002
+global_step=39208, episodic_return=[12.], delay=5
+SPS: 8998
+global_step=39347, episodic_return=[139.], delay=3
+global_step=39369, episodic_return=[22.], delay=3
+SPS: 8992
+SPS: 8989
+global_step=39517, episodic_return=[148.], delay=5
+global_step=39534, episodic_return=[17.], delay=3
+SPS: 8982
+global_step=39671, episodic_return=[137.], delay=3
+SPS: 8979
+global_step=39722, episodic_return=[51.], delay=3
+SPS: 8973
+global_step=39881, episodic_return=[159.], delay=1
+global_step=39892, episodic_return=[11.], delay=1
+SPS: 8968
+global_step=39980, episodic_return=[88.], delay=1
+SPS: 8965
+SPS: 8960
+global_step=40105, episodic_return=[125.], delay=3
+global_step=40139, episodic_return=[34.], delay=3
+global_step=40200, episodic_return=[61.], delay=5
+SPS: 8954
+global_step=40283, episodic_return=[83.], delay=1
+SPS: 8950
+global_step=40330, episodic_return=[47.], delay=3
+global_step=40346, episodic_return=[16.], delay=5
+SPS: 8944
+global_step=40424, episodic_return=[78.], delay=1
+global_step=40481, episodic_return=[57.], delay=3
+SPS: 8939
+global_step=40517, episodic_return=[36.], delay=3
+global_step=40547, episodic_return=[30.], delay=1
+global_step=40574, episodic_return=[27.], delay=3
+SPS: 8932
+global_step=40664, episodic_return=[90.], delay=3
+SPS: 8927
+global_step=40738, episodic_return=[74.], delay=3
+global_step=40772, episodic_return=[34.], delay=3
+SPS: 8921
+SPS: 8917
+global_step=40967, episodic_return=[195.], delay=1
+global_step=40985, episodic_return=[18.], delay=3
+SPS: 8911
+global_step=41004, episodic_return=[19.], delay=1
+SPS: 8907
+global_step=41138, episodic_return=[134.], delay=1
+global_step=41161, episodic_return=[23.], delay=5
+global_step=41190, episodic_return=[29.], delay=5
+SPS: 8901
+global_step=41215, episodic_return=[25.], delay=5
+global_step=41269, episodic_return=[54.], delay=1
+global_step=41284, episodic_return=[15.], delay=3
+SPS: 8897
+global_step=41305, episodic_return=[21.], delay=3
+global_step=41399, episodic_return=[94.], delay=3
+SPS: 8890
+global_step=41431, episodic_return=[32.], delay=3
+global_step=41449, episodic_return=[18.], delay=5
+global_step=41488, episodic_return=[39.], delay=3
+SPS: 8884
+global_step=41584, episodic_return=[96.], delay=5
+SPS: 8880
+global_step=41603, episodic_return=[19.], delay=1
+SPS: 8874
+global_step=41727, episodic_return=[124.], delay=3
+global_step=41773, episodic_return=[46.], delay=3
+SPS: 8871
+global_step=41814, episodic_return=[41.], delay=5
+global_step=41828, episodic_return=[14.], delay=1
+global_step=41896, episodic_return=[68.], delay=1
+SPS: 8865
+global_step=41913, episodic_return=[17.], delay=3
+global_step=41965, episodic_return=[52.], delay=3
+global_step=41987, episodic_return=[22.], delay=1
+SPS: 8859
+global_step=42048, episodic_return=[61.], delay=3
+global_step=42075, episodic_return=[27.], delay=1
+SPS: 8855
+global_step=42119, episodic_return=[44.], delay=1
+SPS: 8850
+global_step=42259, episodic_return=[140.], delay=5
+SPS: 8844
+global_step=42346, episodic_return=[87.], delay=3
+global_step=42365, episodic_return=[19.], delay=3
+SPS: 8838
+global_step=42459, episodic_return=[94.], delay=3
+SPS: 8835
+global_step=42523, episodic_return=[64.], delay=3
+global_step=42557, episodic_return=[34.], delay=1
+global_step=42580, episodic_return=[23.], delay=5
+SPS: 8828
+global_step=42691, episodic_return=[111.], delay=1
+SPS: 8822
+global_step=42728, episodic_return=[37.], delay=3
+global_step=42798, episodic_return=[70.], delay=5
+SPS: 8818
+global_step=42816, episodic_return=[18.], delay=3
+global_step=42854, episodic_return=[38.], delay=3
+SPS: 8814
+global_step=42915, episodic_return=[61.], delay=3
+global_step=42943, episodic_return=[28.], delay=3
+SPS: 8806
+global_step=43021, episodic_return=[78.], delay=1
+global_step=43069, episodic_return=[48.], delay=5
+SPS: 8801
+global_step=43102, episodic_return=[33.], delay=5
+global_step=43114, episodic_return=[12.], delay=1
+global_step=43126, episodic_return=[12.], delay=5
+SPS: 8793
+global_step=43210, episodic_return=[84.], delay=5
+global_step=43244, episodic_return=[34.], delay=3
+global_step=43283, episodic_return=[39.], delay=1
+SPS: 8787
+global_step=43334, episodic_return=[51.], delay=3
+SPS: 8783
+global_step=43428, episodic_return=[94.], delay=1
+global_step=43488, episodic_return=[60.], delay=3
+SPS: 8778
+global_step=43517, episodic_return=[29.], delay=3
+global_step=43536, episodic_return=[19.], delay=1
+global_step=43581, episodic_return=[45.], delay=3
+SPS: 8771
+SPS: 8767
+global_step=43755, episodic_return=[174.], delay=3
+SPS: 8763
+global_step=43877, episodic_return=[122.], delay=3
+SPS: 8758
+SPS: 8754
+global_step=44024, episodic_return=[147.], delay=3
+SPS: 8749
+global_step=44155, episodic_return=[131.], delay=1
+global_step=44198, episodic_return=[43.], delay=5
+SPS: 8744
+global_step=44269, episodic_return=[71.], delay=1
+global_step=44290, episodic_return=[21.], delay=3
+SPS: 8739
+global_step=44349, episodic_return=[59.], delay=3
+SPS: 8735
+SPS: 8731
+global_step=44556, episodic_return=[207.], delay=3
+SPS: 8728
+global_step=44655, episodic_return=[99.], delay=1
+global_step=44666, episodic_return=[11.], delay=3
+SPS: 8722
+SPS: 8718
+global_step=44844, episodic_return=[178.], delay=5
+SPS: 8714
+global_step=44948, episodic_return=[104.], delay=3
+global_step=44982, episodic_return=[34.], delay=3
+SPS: 8709
+global_step=45026, episodic_return=[44.], delay=3
+SPS: 8705
+global_step=45156, episodic_return=[130.], delay=1
+SPS: 8701
+global_step=45202, episodic_return=[46.], delay=5
+global_step=45253, episodic_return=[51.], delay=5
+SPS: 8696
+global_step=45342, episodic_return=[89.], delay=1
+SPS: 8692
+SPS: 8689
+global_step=45509, episodic_return=[167.], delay=3
+global_step=45518, episodic_return=[9.], delay=3
+SPS: 8684
+SPS: 8681
+global_step=45733, episodic_return=[215.], delay=3
+global_step=45743, episodic_return=[10.], delay=3
+SPS: 8675
+global_step=45827, episodic_return=[84.], delay=3
+SPS: 8672
+global_step=45955, episodic_return=[128.], delay=3
+SPS: 8667
+global_step=46006, episodic_return=[51.], delay=3
+global_step=46030, episodic_return=[24.], delay=5
+SPS: 8660
+global_step=46137, episodic_return=[107.], delay=1
+global_step=46155, episodic_return=[18.], delay=3
+SPS: 8655
+global_step=46298, episodic_return=[143.], delay=3
+SPS: 8651
+global_step=46353, episodic_return=[55.], delay=1
+global_step=46376, episodic_return=[23.], delay=5
+SPS: 8646
+global_step=46430, episodic_return=[54.], delay=1
+global_step=46462, episodic_return=[32.], delay=3
+SPS: 8641
+global_step=46519, episodic_return=[57.], delay=3
+global_step=46556, episodic_return=[37.], delay=5
+SPS: 8636
+global_step=46687, episodic_return=[131.], delay=3
+SPS: 8631
+global_step=46760, episodic_return=[73.], delay=3
+SPS: 8627
+global_step=46868, episodic_return=[108.], delay=5
+SPS: 8624
+global_step=46906, episodic_return=[38.], delay=5
+SPS: 8619
+global_step=47001, episodic_return=[95.], delay=3
+SPS: 8614
+global_step=47166, episodic_return=[165.], delay=3
+global_step=47179, episodic_return=[13.], delay=3
+SPS: 8610
+global_step=47240, episodic_return=[61.], delay=5
+SPS: 8606
+global_step=47329, episodic_return=[89.], delay=5
+SPS: 8602
+global_step=47416, episodic_return=[87.], delay=5
+global_step=47426, episodic_return=[10.], delay=5
+SPS: 8597
+global_step=47558, episodic_return=[132.], delay=3
+SPS: 8593
+global_step=47668, episodic_return=[110.], delay=3
+SPS: 8589
+global_step=47741, episodic_return=[73.], delay=3
+global_step=47764, episodic_return=[23.], delay=3
+SPS: 8584
+global_step=47816, episodic_return=[52.], delay=3
+SPS: 8580
+global_step=47907, episodic_return=[91.], delay=3
+global_step=47990, episodic_return=[83.], delay=3
+SPS: 8575
+SPS: 8572
+global_step=48151, episodic_return=[161.], delay=1
+global_step=48170, episodic_return=[19.], delay=5
+SPS: 8568
+SPS: 8566
+global_step=48320, episodic_return=[150.], delay=1
+global_step=48375, episodic_return=[55.], delay=3
+SPS: 8560
+global_step=48463, episodic_return=[88.], delay=3
+global_step=48493, episodic_return=[30.], delay=5
+SPS: 8554
+SPS: 8552
+global_step=48647, episodic_return=[154.], delay=3
+global_step=48673, episodic_return=[26.], delay=1
+global_step=48696, episodic_return=[23.], delay=5
+SPS: 8545
+global_step=48738, episodic_return=[42.], delay=5
+global_step=48749, episodic_return=[11.], delay=3
+global_step=48780, episodic_return=[31.], delay=1
+global_step=48789, episodic_return=[9.], delay=5
+SPS: 8540
+global_step=48887, episodic_return=[98.], delay=3
+SPS: 8535
+global_step=48919, episodic_return=[32.], delay=3
+global_step=48940, episodic_return=[21.], delay=5
+SPS: 8530
+global_step=49010, episodic_return=[70.], delay=3
+global_step=49076, episodic_return=[66.], delay=1
+SPS: 8525
+global_step=49110, episodic_return=[34.], delay=3
+global_step=49172, episodic_return=[62.], delay=5
+SPS: 8520
+global_step=49254, episodic_return=[82.], delay=3
+SPS: 8516
+global_step=49331, episodic_return=[77.], delay=5
+SPS: 8510
+global_step=49443, episodic_return=[112.], delay=1
+global_step=49475, episodic_return=[32.], delay=1
+global_step=49489, episodic_return=[14.], delay=5
+SPS: 8505
+global_step=49505, episodic_return=[16.], delay=5
+SPS: 8500
+global_step=49637, episodic_return=[132.], delay=3
+SPS: 8496
+global_step=49724, episodic_return=[87.], delay=3
+SPS: 8492
+global_step=49808, episodic_return=[84.], delay=1
+SPS: 8488
+global_step=49929, episodic_return=[121.], delay=1
+SPS: 8485
+global_step=50018, episodic_return=[89.], delay=3
+global_step=50087, episodic_return=[69.], delay=3
+SPS: 8479
+SPS: 8475
+global_step=50260, episodic_return=[173.], delay=1
+SPS: 8470
+global_step=50325, episodic_return=[65.], delay=5
+global_step=50335, episodic_return=[10.], delay=5
+global_step=50394, episodic_return=[59.], delay=3
+SPS: 8465
+global_step=50435, episodic_return=[41.], delay=1
+SPS: 8460
+global_step=50594, episodic_return=[159.], delay=1
+SPS: 8456
+global_step=50691, episodic_return=[97.], delay=3
+SPS: 8452
+global_step=50748, episodic_return=[57.], delay=3
+global_step=50771, episodic_return=[23.], delay=5
+SPS: 8447
+global_step=50816, episodic_return=[45.], delay=1
+global_step=50862, episodic_return=[46.], delay=3
+SPS: 8442
+global_step=50955, episodic_return=[93.], delay=3
+SPS: 8438
+global_step=51094, episodic_return=[139.], delay=3
+SPS: 8433
+SPS: 8430
+global_step=51258, episodic_return=[164.], delay=5
+global_step=51281, episodic_return=[23.], delay=5
+SPS: 8425
+global_step=51315, episodic_return=[34.], delay=3
+SPS: 8420
+global_step=51419, episodic_return=[104.], delay=3
+SPS: 8416
+global_step=51530, episodic_return=[111.], delay=1
+SPS: 8411
+global_step=51636, episodic_return=[106.], delay=5
+SPS: 8406
+global_step=51735, episodic_return=[99.], delay=3
+SPS: 8401
+global_step=51837, episodic_return=[102.], delay=3
+global_step=51850, episodic_return=[13.], delay=3
+SPS: 8396
+global_step=51980, episodic_return=[130.], delay=1
+SPS: 8391
+global_step=52027, episodic_return=[47.], delay=1
+SPS: 8386
+SPS: 8383
+global_step=52206, episodic_return=[179.], delay=1
+global_step=52235, episodic_return=[29.], delay=3
+global_step=52271, episodic_return=[36.], delay=5
+SPS: 8377
+global_step=52316, episodic_return=[45.], delay=1
+global_step=52349, episodic_return=[33.], delay=3
+SPS: 8373
+global_step=52439, episodic_return=[90.], delay=3
+SPS: 8369
+global_step=52540, episodic_return=[101.], delay=3
+global_step=52560, episodic_return=[20.], delay=5
+SPS: 8363
+SPS: 8358
+SPS: 8355
+global_step=52819, episodic_return=[259.], delay=1
+SPS: 8350
+global_step=52956, episodic_return=[137.], delay=5
+global_step=52995, episodic_return=[39.], delay=3
+SPS: 8346
+SPS: 8341
+global_step=53197, episodic_return=[202.], delay=5
+SPS: 8337
+global_step=53208, episodic_return=[11.], delay=5
+SPS: 8332
+global_step=53319, episodic_return=[111.], delay=3
+SPS: 8329
+global_step=53414, episodic_return=[95.], delay=1
+SPS: 8323
+global_step=53570, episodic_return=[156.], delay=1
+SPS: 8317
+global_step=53695, episodic_return=[125.], delay=1
+SPS: 8312
+global_step=53781, episodic_return=[86.], delay=3
+SPS: 8308
+SPS: 8304
+global_step=53998, episodic_return=[217.], delay=3
+SPS: 8299
+global_step=54093, episodic_return=[95.], delay=1
+SPS: 8294
+global_step=54136, episodic_return=[43.], delay=3
+SPS: 8290
+global_step=54224, episodic_return=[88.], delay=3
+SPS: 8285
+SPS: 8281
+SPS: 8277
+global_step=54504, episodic_return=[280.], delay=3
+global_step=54600, episodic_return=[96.], delay=3
+SPS: 8271
+global_step=54614, episodic_return=[14.], delay=3
+SPS: 8267
+global_step=54729, episodic_return=[115.], delay=3
+global_step=54779, episodic_return=[50.], delay=3
+SPS: 8264
+global_step=54881, episodic_return=[102.], delay=3
+SPS: 8259
+SPS: 8255
+global_step=55062, episodic_return=[181.], delay=5
+SPS: 8250
+SPS: 8247
+global_step=55278, episodic_return=[216.], delay=1
+SPS: 8242
+global_step=55394, episodic_return=[116.], delay=3
+SPS: 8237
+SPS: 8234
+global_step=55527, episodic_return=[133.], delay=3
+global_step=55542, episodic_return=[15.], delay=5
+SPS: 8228
+global_step=55616, episodic_return=[74.], delay=3
+SPS: 8223
+global_step=55765, episodic_return=[149.], delay=3
+global_step=55780, episodic_return=[15.], delay=5
+global_step=55792, episodic_return=[12.], delay=3
+SPS: 8217
+SPS: 8214
+global_step=55947, episodic_return=[155.], delay=5
+SPS: 8210
+global_step=56004, episodic_return=[57.], delay=3
+SPS: 8205
+global_step=56119, episodic_return=[115.], delay=5
+SPS: 8201
+SPS: 8198
+global_step=56306, episodic_return=[187.], delay=3
+global_step=56348, episodic_return=[42.], delay=5
+SPS: 8193
+global_step=56431, episodic_return=[83.], delay=1
+SPS: 8189
+global_step=56540, episodic_return=[109.], delay=5
+global_step=56579, episodic_return=[39.], delay=1
+SPS: 8183
+SPS: 8179
+SPS: 8175
+SPS: 8173
+global_step=56950, episodic_return=[371.], delay=1
+SPS: 8167
+SPS: 8163
+global_step=57193, episodic_return=[243.], delay=1
+SPS: 8158
+SPS: 8154
+global_step=57336, episodic_return=[143.], delay=3
+SPS: 8149
+SPS: 8145
+global_step=57522, episodic_return=[186.], delay=1
+SPS: 8140
+SPS: 8135
+global_step=57715, episodic_return=[193.], delay=1
+global_step=57760, episodic_return=[45.], delay=5
+SPS: 8131
+SPS: 8127
+SPS: 8123
+SPS: 8119
+global_step=58157, episodic_return=[397.], delay=3
+SPS: 8114
+global_step=58271, episodic_return=[114.], delay=3
+global_step=58282, episodic_return=[11.], delay=5
+SPS: 8109
+SPS: 8105
+global_step=58454, episodic_return=[172.], delay=5
+SPS: 8101
+global_step=58515, episodic_return=[61.], delay=3
+SPS: 8094
+SPS: 8090
+global_step=58742, episodic_return=[227.], delay=3
+global_step=58755, episodic_return=[13.], delay=1
+SPS: 8085
+global_step=58857, episodic_return=[102.], delay=5
+SPS: 8081
+global_step=58984, episodic_return=[127.], delay=3
+SPS: 8077
+SPS: 8073
+SPS: 8069
+global_step=59283, episodic_return=[299.], delay=1
+SPS: 8065
+SPS: 8061
+global_step=59476, episodic_return=[193.], delay=5
+global_step=59495, episodic_return=[19.], delay=5
+SPS: 8057
+SPS: 8052
+SPS: 8049
+SPS: 8045
+global_step=59822, episodic_return=[327.], delay=3
+SPS: 8042
+SPS: 8038
+global_step=60082, episodic_return=[260.], delay=3
+SPS: 8032
+global_step=60133, episodic_return=[51.], delay=3
+SPS: 8027
+SPS: 8023
+global_step=60384, episodic_return=[251.], delay=5
+SPS: 8017
+SPS: 8014
+global_step=60553, episodic_return=[169.], delay=3
+SPS: 8010
+SPS: 8006
+global_step=60701, episodic_return=[148.], delay=3
+SPS: 8002
+global_step=60808, episodic_return=[107.], delay=3
+SPS: 7998
+global_step=60926, episodic_return=[118.], delay=3
+SPS: 7994
+SPS: 7990
+SPS: 7987
+SPS: 7984
+SPS: 7980
+global_step=61419, episodic_return=[493.], delay=1
+SPS: 7976
+SPS: 7972
+global_step=61646, episodic_return=[227.], delay=3
+SPS: 7968
+global_step=61751, episodic_return=[105.], delay=3
+SPS: 7964
+global_step=61869, episodic_return=[118.], delay=5
+SPS: 7958
+SPS: 7954
+global_step=62100, episodic_return=[231.], delay=3
+SPS: 7951
+SPS: 7947
+global_step=62206, episodic_return=[106.], delay=1
+SPS: 7943
+global_step=62339, episodic_return=[133.], delay=5
+SPS: 7939
+global_step=62462, episodic_return=[123.], delay=1
+SPS: 7935
+SPS: 7931
+global_step=62666, episodic_return=[204.], delay=3
+SPS: 7927
+SPS: 7919
+SPS: 7916
+SPS: 7912
+SPS: 7908
+global_step=63135, episodic_return=[469.], delay=3
+SPS: 7904
+global_step=63264, episodic_return=[129.], delay=3
+SPS: 7899
+SPS: 7896
+SPS: 7891
+global_step=63541, episodic_return=[277.], delay=3
+SPS: 7886
+SPS: 7883
+SPS: 7879
+SPS: 7875
+SPS: 7871
+global_step=64041, episodic_return=[500.], delay=1
+SPS: 7866
+global_step=64167, episodic_return=[126.], delay=3
+SPS: 7859
+SPS: 7856
+global_step=64386, episodic_return=[219.], delay=3
+SPS: 7851
+SPS: 7846
+SPS: 7841
+SPS: 7838
+SPS: 7833
+global_step=64815, episodic_return=[429.], delay=3
+SPS: 7828
+SPS: 7824
+global_step=65019, episodic_return=[204.], delay=1
+SPS: 7820
+SPS: 7816
+global_step=65217, episodic_return=[198.], delay=5
+SPS: 7811
+SPS: 7808
+global_step=65421, episodic_return=[204.], delay=3
+SPS: 7804
+SPS: 7799
+SPS: 7795
+SPS: 7792
+global_step=65812, episodic_return=[391.], delay=3
+SPS: 7787
+SPS: 7783
+global_step=66087, episodic_return=[275.], delay=1
+SPS: 7777
+SPS: 7774
+SPS: 7770
+SPS: 7766
+global_step=66491, episodic_return=[404.], delay=3
+SPS: 7761
+SPS: 7757
+SPS: 7753
+SPS: 7750
+global_step=66881, episodic_return=[390.], delay=1
+SPS: 7745
+SPS: 7741
+SPS: 7738
+global_step=67167, episodic_return=[286.], delay=1
+SPS: 7733
+SPS: 7729
+global_step=67345, episodic_return=[178.], delay=3
+SPS: 7725
+SPS: 7722
+SPS: 7717
+global_step=67601, episodic_return=[256.], delay=3
+global_step=67672, episodic_return=[71.], delay=5
+SPS: 7712
+global_step=67712, episodic_return=[40.], delay=1
+SPS: 7708
+SPS: 7704
+global_step=68000, episodic_return=[288.], delay=3
+SPS: 7700
+SPS: 7697
+SPS: 7692
+global_step=68287, episodic_return=[287.], delay=5
+SPS: 7688
+SPS: 7683
+SPS: 7680
+SPS: 7675
+SPS: 7672
+global_step=68787, episodic_return=[500.], delay=1
+SPS: 7667
+SPS: 7663
+SPS: 7660
+SPS: 7656
+SPS: 7653
+global_step=69287, episodic_return=[500.], delay=1
+SPS: 7647
+SPS: 7642
+SPS: 7638
+SPS: 7635
+SPS: 7630
+global_step=69781, episodic_return=[494.], delay=3
+SPS: 7626
+SPS: 7623
+SPS: 7619
+SPS: 7616
+global_step=70136, episodic_return=[355.], delay=5
+global_step=70148, episodic_return=[12.], delay=3
+SPS: 7580
+SPS: 7570
+global_step=70307, episodic_return=[159.], delay=3
+global_step=70378, episodic_return=[71.], delay=3
+SPS: 7566
+SPS: 7562
+global_step=70590, episodic_return=[212.], delay=3
+SPS: 7558
+SPS: 7554
+global_step=70753, episodic_return=[163.], delay=5
+SPS: 7549
+SPS: 7545
+SPS: 7541
+SPS: 7538
+global_step=71184, episodic_return=[431.], delay=5
+SPS: 7534
+SPS: 7530
+SPS: 7526
+SPS: 7523
+SPS: 7519
+global_step=71684, episodic_return=[500.], delay=3
+SPS: 7515
+SPS: 7510
+SPS: 7507
+SPS: 7503
+global_step=72074, episodic_return=[390.], delay=3
+SPS: 7498
+SPS: 7494
+SPS: 7490
+SPS: 7487
+SPS: 7484
+global_step=72544, episodic_return=[470.], delay=3
+SPS: 7479
+SPS: 7475
+SPS: 7471
+SPS: 7467
+SPS: 7465
+global_step=73044, episodic_return=[500.], delay=3
+SPS: 7460
+SPS: 7457
+SPS: 7453
+global_step=73336, episodic_return=[292.], delay=5
+SPS: 7448
+SPS: 7446
+global_step=73571, episodic_return=[235.], delay=5
+SPS: 7441
+SPS: 7438
+SPS: 7434
+global_step=73839, episodic_return=[268.], delay=5
+SPS: 7429
+SPS: 7425
+SPS: 7421
+global_step=74195, episodic_return=[356.], delay=3
+SPS: 7417
+SPS: 7414
+SPS: 7410
+SPS: 7406
+SPS: 7402
+global_step=74608, episodic_return=[413.], delay=3
+SPS: 7398
+SPS: 7395
+SPS: 7391
+SPS: 7388
+global_step=75077, episodic_return=[469.], delay=3
+SPS: 7357
+SPS: 7349
+SPS: 7344
+global_step=75380, episodic_return=[303.], delay=5
+SPS: 7340
+SPS: 7336
+SPS: 7331
+SPS: 7328
+global_step=75748, episodic_return=[368.], delay=3
+SPS: 7326
+SPS: 7324
+SPS: 7321
+SPS: 7319
+SPS: 7315
+global_step=76248, episodic_return=[500.], delay=1
+SPS: 7311
+SPS: 7308
+SPS: 7305
+global_step=76585, episodic_return=[337.], delay=3
+SPS: 7300
+SPS: 7297
+SPS: 7293
+SPS: 7289
+SPS: 7286
+global_step=77006, episodic_return=[421.], delay=3
+SPS: 7282
+SPS: 7279
+SPS: 7275
+SPS: 7272
+global_step=77433, episodic_return=[427.], delay=3
+SPS: 7268
+SPS: 7264
+SPS: 7261
+SPS: 7257
+global_step=77839, episodic_return=[406.], delay=3
+SPS: 7253
+SPS: 7250
+SPS: 7246
+SPS: 7242
+global_step=78201, episodic_return=[362.], delay=5
+SPS: 7239
+SPS: 7235
+SPS: 7231
+SPS: 7226
+global_step=78670, episodic_return=[469.], delay=3
+SPS: 7218
+SPS: 7212
+SPS: 7207
+SPS: 7185
+global_step=79063, episodic_return=[393.], delay=3
+SPS: 7175
+SPS: 7165
+SPS: 7156
+SPS: 7149
+SPS: 7138
+global_step=79524, episodic_return=[461.], delay=3
+SPS: 7130
+SPS: 7121
+SPS: 7115
+SPS: 7110
+SPS: 7104
+global_step=80024, episodic_return=[500.], delay=1
+SPS: 7102
+SPS: 7097
+SPS: 7093
+SPS: 7089
+SPS: 7085
+global_step=80524, episodic_return=[500.], delay=3
+SPS: 7079
+SPS: 7075
+SPS: 7070
+SPS: 7066
+SPS: 6775
+global_step=81011, episodic_return=[487.], delay=5
+SPS: 6759
+SPS: 6748
+SPS: 6745
+SPS: 6735
+SPS: 6725
+global_step=81511, episodic_return=[500.], delay=5
+SPS: 6699
+SPS: 6692
+SPS: 6689
+SPS: 6682
+global_step=81982, episodic_return=[471.], delay=3
+global_step=81993, episodic_return=[11.], delay=3
+SPS: 6679
+SPS: 6675
+SPS: 6673
+SPS: 6664
+SPS: 6653
+global_step=82412, episodic_return=[419.], delay=3
+SPS: 6649
+SPS: 6646
+SPS: 6642
+SPS: 6639
+global_step=82840, episodic_return=[428.], delay=1
+SPS: 6636
+SPS: 6627
+SPS: 6620
+SPS: 6612
+global_step=83241, episodic_return=[401.], delay=5
+SPS: 6601
+SPS: 6598
+SPS: 6594
+SPS: 6590
+SPS: 6587
+global_step=83741, episodic_return=[500.], delay=1
+SPS: 6583
+SPS: 6579
+SPS: 6576
+SPS: 6572
+SPS: 6569
+global_step=84241, episodic_return=[500.], delay=3
+SPS: 6565
+SPS: 6562
+SPS: 6559
+SPS: 6556
+SPS: 6553
+global_step=84741, episodic_return=[500.], delay=1
+SPS: 6550
+SPS: 6547
+SPS: 6544
+SPS: 6541
+SPS: 6539
+global_step=85241, episodic_return=[500.], delay=1
+SPS: 6535
+SPS: 6531
+SPS: 6527
+SPS: 6525
+SPS: 6520
+global_step=85741, episodic_return=[500.], delay=3
+SPS: 6516
+SPS: 6510
+SPS: 6503
+SPS: 6498
+SPS: 6488
+global_step=86241, episodic_return=[500.], delay=3
+SPS: 6477
+SPS: 6466
+SPS: 6456
+SPS: 6452
+SPS: 6447
+global_step=86741, episodic_return=[500.], delay=1
+SPS: 6443
+SPS: 6437
+SPS: 6432
+SPS: 6428
+SPS: 6424
+global_step=87241, episodic_return=[500.], delay=1
+SPS: 6420
+SPS: 6416
+SPS: 6413
+SPS: 6406
+SPS: 6401
+global_step=87741, episodic_return=[500.], delay=1
+SPS: 6397
+SPS: 6394
+SPS: 6390
+SPS: 6387
+SPS: 6384
+global_step=88241, episodic_return=[500.], delay=3
+SPS: 6380
+SPS: 6376
+SPS: 6370
+SPS: 6367
+SPS: 6364
+global_step=88741, episodic_return=[500.], delay=3
+SPS: 6360
+SPS: 6357
+SPS: 6354
+SPS: 6351
+SPS: 6348
+global_step=89241, episodic_return=[500.], delay=3
+SPS: 6345
+SPS: 6342
+SPS: 6339
+SPS: 6336
+SPS: 6334
+global_step=89741, episodic_return=[500.], delay=3
+SPS: 6330
+SPS: 6327
+SPS: 6325
+SPS: 6322
+SPS: 6319
+global_step=90241, episodic_return=[500.], delay=1
+SPS: 6316
+SPS: 6313
+SPS: 6311
+SPS: 6308
+SPS: 6305
+global_step=90741, episodic_return=[500.], delay=5
+SPS: 6302
+SPS: 6300
+SPS: 6297
+SPS: 6295
+SPS: 6292
+global_step=91241, episodic_return=[500.], delay=5
+SPS: 6289
+SPS: 6286
+SPS: 6284
+SPS: 6280
+SPS: 6278
+global_step=91741, episodic_return=[500.], delay=3
+SPS: 6275
+SPS: 6273
+SPS: 6270
+SPS: 6268
+SPS: 6266
+global_step=92241, episodic_return=[500.], delay=3
+SPS: 6263
+SPS: 6261
+SPS: 6258
+SPS: 6255
+SPS: 6253
+global_step=92741, episodic_return=[500.], delay=3
+SPS: 6250
+SPS: 6248
+SPS: 6245
+SPS: 6242
+SPS: 6240
+global_step=93241, episodic_return=[500.], delay=3
+SPS: 6238
+SPS: 6235
+SPS: 6233
+SPS: 6230
+SPS: 6229
+global_step=93741, episodic_return=[500.], delay=3
+SPS: 6226
+SPS: 6223
+SPS: 6221
+SPS: 6219
+SPS: 6216
+global_step=94241, episodic_return=[500.], delay=3
+SPS: 6214
+SPS: 6212
+SPS: 6209
+SPS: 6207
+SPS: 6206
+global_step=94741, episodic_return=[500.], delay=1
+SPS: 6203
+SPS: 6201
+SPS: 6198
+SPS: 6196
+SPS: 6193
+global_step=95241, episodic_return=[500.], delay=5
+SPS: 6190
+SPS: 6188
+SPS: 6186
+SPS: 6184
+SPS: 6182
+global_step=95741, episodic_return=[500.], delay=3
+SPS: 6180
+SPS: 6177
+SPS: 6175
+SPS: 6173
+SPS: 6170
+global_step=96241, episodic_return=[500.], delay=5
+SPS: 6168
+SPS: 6166
+SPS: 6164
+SPS: 6161
+SPS: 6160
+global_step=96741, episodic_return=[500.], delay=1
+SPS: 6157
+SPS: 6156
+SPS: 6154
+SPS: 6151
+SPS: 6149
+global_step=97241, episodic_return=[500.], delay=3
+SPS: 6146
+SPS: 6144
+SPS: 6142
+SPS: 6140
+SPS: 6137
+global_step=97741, episodic_return=[500.], delay=3
+SPS: 6135
+SPS: 6133
+SPS: 6131
+SPS: 6129
+SPS: 6127
+global_step=98241, episodic_return=[500.], delay=1
+SPS: 6124
+SPS: 6122
+SPS: 6120
+SPS: 6117
+SPS: 6116
+global_step=98741, episodic_return=[500.], delay=3
+SPS: 6113
+SPS: 6111
+SPS: 6109
+SPS: 6107
+SPS: 6106
+global_step=99241, episodic_return=[500.], delay=5
+SPS: 6103
+SPS: 6102
+SPS: 6099
+SPS: 6098
+SPS: 6096
+global_step=99741, episodic_return=[500.], delay=1
+SPS: 6093
+SPS: 6092
+SPS: 6090
+SPS: 6087
+SPS: 6086
+global_step=100241, episodic_return=[500.], delay=3
+SPS: 6083
+SPS: 6081
+SPS: 6079
+SPS: 6077
+SPS: 6075
+global_step=100741, episodic_return=[500.], delay=5
+SPS: 6073
+SPS: 6071
+SPS: 6070
+SPS: 6068
+SPS: 6066
+global_step=101241, episodic_return=[500.], delay=1
+SPS: 6064
+SPS: 6062
+SPS: 6060
+SPS: 6059
+SPS: 6057
+global_step=101741, episodic_return=[500.], delay=3
+SPS: 6055
+SPS: 6052
+SPS: 6051
+SPS: 6048
+SPS: 6047
+global_step=102241, episodic_return=[500.], delay=1
+SPS: 6045
+SPS: 6043
+SPS: 6040
+SPS: 6038
+SPS: 6036
+global_step=102741, episodic_return=[500.], delay=1
+SPS: 6034
+SPS: 6033
+SPS: 6031
+SPS: 6029
+SPS: 6028
+global_step=103241, episodic_return=[500.], delay=3
+SPS: 6026
+SPS: 6024
+SPS: 6023
+SPS: 6021
+SPS: 6019
+global_step=103741, episodic_return=[500.], delay=3
+SPS: 6017
+SPS: 6015
+SPS: 6014
+SPS: 6012
+SPS: 6011
+global_step=104241, episodic_return=[500.], delay=3
+SPS: 6008
+SPS: 6007
+SPS: 6005
+SPS: 6004
+SPS: 6003
+global_step=104741, episodic_return=[500.], delay=3
+SPS: 6000
+SPS: 5999
+SPS: 5997
+SPS: 5995
+SPS: 5993
+global_step=105241, episodic_return=[500.], delay=1
+SPS: 5991
+SPS: 5989
+SPS: 5988
+SPS: 5986
+SPS: 5985
+global_step=105741, episodic_return=[500.], delay=1
+SPS: 5983
+SPS: 5981
+SPS: 5980
+SPS: 5978
+SPS: 5977
+global_step=106241, episodic_return=[500.], delay=5
+SPS: 5975
+SPS: 5973
+SPS: 5972
+SPS: 5970
+SPS: 5969
+global_step=106741, episodic_return=[500.], delay=1
+SPS: 5967
+SPS: 5965
+SPS: 5963
+SPS: 5962
+SPS: 5960
+global_step=107241, episodic_return=[500.], delay=5
+SPS: 5957
+SPS: 5955
+SPS: 5954
+SPS: 5952
+SPS: 5950
+global_step=107741, episodic_return=[500.], delay=3
+SPS: 5948
+SPS: 5946
+SPS: 5945
+SPS: 5943
+SPS: 5941
+global_step=108241, episodic_return=[500.], delay=5
+SPS: 5940
+SPS: 5938
+SPS: 5936
+SPS: 5934
+SPS: 5933
+global_step=108741, episodic_return=[500.], delay=3
+SPS: 5931
+SPS: 5929
+SPS: 5928
+SPS: 5926
+SPS: 5918
+global_step=109241, episodic_return=[500.], delay=3
+SPS: 5915
+SPS: 5914
+SPS: 5913
+SPS: 5911
+SPS: 5910
+global_step=109741, episodic_return=[500.], delay=5
+SPS: 5908
+SPS: 5907
+SPS: 5905
+SPS: 5904
+SPS: 5902
+global_step=110241, episodic_return=[500.], delay=5
+SPS: 5901
+SPS: 5899
+SPS: 5898
+SPS: 5897
+SPS: 5896
+global_step=110741, episodic_return=[500.], delay=1
+SPS: 5894
+SPS: 5893
+SPS: 5892
+SPS: 5890
+SPS: 5889
+global_step=111241, episodic_return=[500.], delay=1
+SPS: 5887
+SPS: 5886
+SPS: 5884
+SPS: 5883
+SPS: 5882
+global_step=111741, episodic_return=[500.], delay=5
+SPS: 5881
+SPS: 5879
+SPS: 5878
+SPS: 5876
+SPS: 5875
+global_step=112241, episodic_return=[500.], delay=3
+SPS: 5873
+SPS: 5872
+SPS: 5871
+SPS: 5869
+global_step=112696, episodic_return=[455.], delay=1
+SPS: 5868
+SPS: 5867
+SPS: 5865
+SPS: 5864
+SPS: 5863
+global_step=113196, episodic_return=[500.], delay=3
+SPS: 5861
+SPS: 5859
+SPS: 5858
+SPS: 5856
+SPS: 5855
+global_step=113665, episodic_return=[469.], delay=1
+SPS: 5852
+SPS: 5851
+SPS: 5849
+SPS: 5848
+SPS: 5847
+global_step=114165, episodic_return=[500.], delay=5
+SPS: 5846
+SPS: 5844
+SPS: 5843
+SPS: 5842
+SPS: 5841
+global_step=114665, episodic_return=[500.], delay=3
+SPS: 5839
+SPS: 5838
+SPS: 5837
+SPS: 5835
+SPS: 5834
+global_step=115165, episodic_return=[500.], delay=5
+SPS: 5833
+SPS: 5832
+SPS: 5831
+SPS: 5830
+SPS: 5829
+global_step=115665, episodic_return=[500.], delay=1
+SPS: 5827
+SPS: 5826
+SPS: 5825
+SPS: 5824
+SPS: 5823
+global_step=116165, episodic_return=[500.], delay=3
+SPS: 5821
+SPS: 5820
+SPS: 5819
+SPS: 5818
+SPS: 5817
+global_step=116665, episodic_return=[500.], delay=3
+SPS: 5815
+SPS: 5814
+SPS: 5813
+SPS: 5812
+SPS: 5811
+global_step=117165, episodic_return=[500.], delay=3
+SPS: 5809
+SPS: 5808
+SPS: 5807
+SPS: 5806
+SPS: 5805
+global_step=117612, episodic_return=[447.], delay=5
+SPS: 5804
+SPS: 5803
+SPS: 5802
+SPS: 5800
+SPS: 5799
+global_step=118112, episodic_return=[500.], delay=1
+SPS: 5798
+SPS: 5797
+SPS: 5796
+SPS: 5795
+SPS: 5793
+global_step=118612, episodic_return=[500.], delay=3
+SPS: 5792
+SPS: 5791
+SPS: 5790
+SPS: 5789
+SPS: 5788
+global_step=119112, episodic_return=[500.], delay=3
+SPS: 5787
+SPS: 5786
+SPS: 5785
+SPS: 5783
+SPS: 5782
+global_step=119612, episodic_return=[500.], delay=5
+SPS: 5781
+SPS: 5780
+SPS: 5779
+SPS: 5778
+SPS: 5777
+global_step=120112, episodic_return=[500.], delay=1
+SPS: 5775
+SPS: 5774
+SPS: 5773
+SPS: 5772
+global_step=120592, episodic_return=[480.], delay=5
+SPS: 5771
+SPS: 5770
+SPS: 5769
+SPS: 5768
+SPS: 5767
+global_step=121092, episodic_return=[500.], delay=1
+SPS: 5765
+SPS: 5765
+SPS: 5764
+SPS: 5763
+SPS: 5762
+global_step=121592, episodic_return=[500.], delay=3
+SPS: 5760
+SPS: 5759
+SPS: 5758
+SPS: 5757
+SPS: 5756
+global_step=122092, episodic_return=[500.], delay=1
+SPS: 5755
+SPS: 5754
+SPS: 5753
+SPS: 5752
+SPS: 5751
+global_step=122592, episodic_return=[500.], delay=3
+SPS: 5750
+SPS: 5749
+SPS: 5748
+SPS: 5747
+SPS: 5746
+global_step=123092, episodic_return=[500.], delay=3
+SPS: 5745
+SPS: 5744
+SPS: 5743
+SPS: 5742
+SPS: 5741
+global_step=123592, episodic_return=[500.], delay=1
+SPS: 5740
+SPS: 5739
+SPS: 5738
+SPS: 5737
+SPS: 5736
+global_step=124092, episodic_return=[500.], delay=3
+SPS: 5735
+SPS: 5734
+SPS: 5733
+SPS: 5732
+SPS: 5731
+global_step=124592, episodic_return=[500.], delay=5
+SPS: 5730
+SPS: 5729
+SPS: 5728
+SPS: 5727
+SPS: 5726
+global_step=125092, episodic_return=[500.], delay=3
+SPS: 5725
+SPS: 5724
+SPS: 5724
+SPS: 5723
+SPS: 5722
+global_step=125592, episodic_return=[500.], delay=3
+SPS: 5720
+SPS: 5719
+SPS: 5719
+SPS: 5718
+SPS: 5717
+global_step=126092, episodic_return=[500.], delay=3
+SPS: 5715
+SPS: 5715
+SPS: 5714
+SPS: 5713
+SPS: 5712
+global_step=126592, episodic_return=[500.], delay=5
+SPS: 5711
+SPS: 5710
+SPS: 5709
+SPS: 5708
+SPS: 5707
+global_step=127092, episodic_return=[500.], delay=1
+SPS: 5706
+SPS: 5705
+SPS: 5704
+SPS: 5704
+SPS: 5703
+global_step=127592, episodic_return=[500.], delay=3
+SPS: 5702
+SPS: 5701
+SPS: 5700
+SPS: 5699
+SPS: 5698
+global_step=128092, episodic_return=[500.], delay=3
+SPS: 5697
+SPS: 5697
+SPS: 5696
+SPS: 5695
+SPS: 5694
+global_step=128592, episodic_return=[500.], delay=3
+SPS: 5693
+SPS: 5692
+SPS: 5691
+SPS: 5690
+SPS: 5690
+global_step=129092, episodic_return=[500.], delay=5
+SPS: 5688
+SPS: 5688
+SPS: 5687
+SPS: 5686
+SPS: 5685
+global_step=129592, episodic_return=[500.], delay=5
+SPS: 5684
+SPS: 5683
+SPS: 5682
+SPS: 5681
+SPS: 5681
+global_step=130088, episodic_return=[496.], delay=1
+SPS: 5680
+SPS: 5679
+SPS: 5678
+SPS: 5677
+SPS: 5676
+global_step=130588, episodic_return=[500.], delay=1
+SPS: 5675
+SPS: 5675
+SPS: 5674
+SPS: 5673
+SPS: 5672
+global_step=131088, episodic_return=[500.], delay=1
+SPS: 5671
+SPS: 5670
+SPS: 5670
+SPS: 5669
+SPS: 5668
+global_step=131588, episodic_return=[500.], delay=3
+SPS: 5667
+SPS: 5666
+SPS: 5665
+SPS: 5664
+SPS: 5663
+global_step=132088, episodic_return=[500.], delay=3
+SPS: 5662
+SPS: 5661
+SPS: 5661
+SPS: 5660
+SPS: 5659
+global_step=132588, episodic_return=[500.], delay=3
+SPS: 5658
+SPS: 5657
+SPS: 5657
+SPS: 5656
+SPS: 5655
+global_step=133088, episodic_return=[500.], delay=5
+SPS: 5654
+SPS: 5653
+SPS: 5652
+SPS: 5651
+SPS: 5650
+global_step=133588, episodic_return=[500.], delay=3
+SPS: 5649
+SPS: 5648
+SPS: 5647
+SPS: 5646
+SPS: 5646
+global_step=134088, episodic_return=[500.], delay=1
+SPS: 5645
+SPS: 5644
+SPS: 5643
+SPS: 5643
+SPS: 5642
+global_step=134588, episodic_return=[500.], delay=3
+SPS: 5640
+SPS: 5639
+SPS: 5638
+SPS: 5637
+SPS: 5636
+global_step=135088, episodic_return=[500.], delay=3
+SPS: 5635
+SPS: 5634
+SPS: 5633
+SPS: 5632
+SPS: 5632
+global_step=135588, episodic_return=[500.], delay=1
+SPS: 5630
+SPS: 5630
+SPS: 5629
+SPS: 5628
+SPS: 5627
+global_step=136088, episodic_return=[500.], delay=3
+SPS: 5626
+SPS: 5625
+SPS: 5624
+SPS: 5624
+SPS: 5623
+global_step=136588, episodic_return=[500.], delay=3
+SPS: 5622
+SPS: 5621
+SPS: 5620
+SPS: 5619
+SPS: 5618
+global_step=137088, episodic_return=[500.], delay=1
+SPS: 5617
+SPS: 5617
+SPS: 5616
+SPS: 5615
+SPS: 5614
+global_step=137588, episodic_return=[500.], delay=3
+SPS: 5613
+SPS: 5613
+SPS: 5612
+SPS: 5612
+SPS: 5611
+global_step=138088, episodic_return=[500.], delay=3
+SPS: 5610
+SPS: 5609
+SPS: 5608
+SPS: 5608
+SPS: 5607
+global_step=138588, episodic_return=[500.], delay=1
+SPS: 5606
+SPS: 5605
+SPS: 5605
+SPS: 5604
+SPS: 5603
+global_step=139088, episodic_return=[500.], delay=5
+SPS: 5602
+SPS: 5601
+SPS: 5600
+SPS: 5600
+SPS: 5599
+global_step=139588, episodic_return=[500.], delay=3
+SPS: 5598
+SPS: 5597
+SPS: 5597
+SPS: 5596
+SPS: 5595
+global_step=140088, episodic_return=[500.], delay=3
+SPS: 5594
+SPS: 5593
+SPS: 5593
+SPS: 5592
+SPS: 5592
+global_step=140588, episodic_return=[500.], delay=3
+SPS: 5591
+SPS: 5590
+SPS: 5589
+SPS: 5588
+SPS: 5587
+global_step=141088, episodic_return=[500.], delay=3
+SPS: 5586
+SPS: 5585
+SPS: 5583
+SPS: 5582
+SPS: 5581
+global_step=141588, episodic_return=[500.], delay=5
+SPS: 5580
+SPS: 5579
+SPS: 5579
+SPS: 5578
+SPS: 5577
+global_step=142088, episodic_return=[500.], delay=5
+SPS: 5576
+SPS: 5576
+SPS: 5575
+SPS: 5574
+SPS: 5574
+global_step=142588, episodic_return=[500.], delay=3
+SPS: 5573
+SPS: 5572
+SPS: 5571
+SPS: 5571
+SPS: 5564
+global_step=143088, episodic_return=[500.], delay=3
+SPS: 5562
+SPS: 5561
+SPS: 5560
+SPS: 5559
+SPS: 5558
+global_step=143588, episodic_return=[500.], delay=1
+SPS: 5558
+SPS: 5557
+SPS: 5557
+SPS: 5556
+SPS: 5556
+global_step=144088, episodic_return=[500.], delay=3
+SPS: 5554
+SPS: 5553
+SPS: 5551
+SPS: 5550
+SPS: 5549
+global_step=144588, episodic_return=[500.], delay=5
+SPS: 5548
+SPS: 5547
+SPS: 5546
+SPS: 5545
+SPS: 5544
+global_step=145088, episodic_return=[500.], delay=3
+SPS: 5543
+SPS: 5542
+SPS: 5541
+SPS: 5540
+SPS: 5540
+global_step=145588, episodic_return=[500.], delay=1
+SPS: 5539
+SPS: 5538
+SPS: 5537
+SPS: 5537
+SPS: 5536
+global_step=146088, episodic_return=[500.], delay=3
+SPS: 5535
+SPS: 5535
+SPS: 5534
+SPS: 5534
+SPS: 5533
+global_step=146588, episodic_return=[500.], delay=3
+SPS: 5532
+SPS: 5531
+SPS: 5531
+SPS: 5530
+SPS: 5529
+global_step=147088, episodic_return=[500.], delay=3
+SPS: 5529
+SPS: 5528
+SPS: 5527
+SPS: 5527
+SPS: 5526
+global_step=147588, episodic_return=[500.], delay=1
+SPS: 5525
+SPS: 5524
+SPS: 5523
+SPS: 5521
+SPS: 5520
+global_step=148088, episodic_return=[500.], delay=3
+SPS: 5519
+SPS: 5518
+SPS: 5517
+SPS: 5515
+SPS: 5515
+global_step=148588, episodic_return=[500.], delay=1
+SPS: 5513
+SPS: 5512
+SPS: 5510
+SPS: 5508
+SPS: 5506
+global_step=149088, episodic_return=[500.], delay=5
+SPS: 5505
+SPS: 5504
+SPS: 5503
+SPS: 5502
+SPS: 5500
+global_step=149588, episodic_return=[500.], delay=1
+SPS: 5499
+SPS: 5498
+SPS: 5496
+SPS: 5495
+SPS: 5495
+global_step=150088, episodic_return=[500.], delay=5
+SPS: 5494
+SPS: 5493
+SPS: 5492
+SPS: 5491
+SPS: 5491
+global_step=150588, episodic_return=[500.], delay=5
+SPS: 5490
+SPS: 5489
+SPS: 5489
+SPS: 5488
+SPS: 5487
+global_step=151088, episodic_return=[500.], delay=5
+SPS: 5485
+SPS: 5484
+SPS: 5483
+SPS: 5482
+SPS: 5482
+global_step=151588, episodic_return=[500.], delay=1
+SPS: 5480
+SPS: 5479
+SPS: 5478
+SPS: 5477
+SPS: 5476
+global_step=152088, episodic_return=[500.], delay=3
+SPS: 5475
+SPS: 5474
+SPS: 5473
+SPS: 5472
+SPS: 5471
+global_step=152588, episodic_return=[500.], delay=3
+SPS: 5470
+SPS: 5469
+SPS: 5468
+SPS: 5467
+SPS: 5466
+global_step=153088, episodic_return=[500.], delay=5
+SPS: 5465
+SPS: 5464
+SPS: 5464
+SPS: 5463
+SPS: 5462
+global_step=153588, episodic_return=[500.], delay=3
+SPS: 5461
+SPS: 5461
+SPS: 5460
+SPS: 5459
+SPS: 5458
+global_step=154088, episodic_return=[500.], delay=1
+SPS: 5457
+SPS: 5456
+SPS: 5455
+SPS: 5455
+SPS: 5454
+global_step=154588, episodic_return=[500.], delay=1
+SPS: 5453
+SPS: 5452
+SPS: 5451
+SPS: 5450
+SPS: 5449
+global_step=155088, episodic_return=[500.], delay=3
+SPS: 5448
+SPS: 5448
+SPS: 5447
+SPS: 5446
+SPS: 5445
+global_step=155588, episodic_return=[500.], delay=3
+SPS: 5444
+SPS: 5443
+SPS: 5442
+SPS: 5441
+SPS: 5440
+global_step=156088, episodic_return=[500.], delay=1
+SPS: 5439
+SPS: 5438
+SPS: 5437
+SPS: 5437
+SPS: 5436
+global_step=156588, episodic_return=[500.], delay=5
+SPS: 5435
+SPS: 5434
+SPS: 5433
+SPS: 5432
+SPS: 5431
+global_step=157088, episodic_return=[500.], delay=5
+SPS: 5430
+SPS: 5429
+SPS: 5429
+SPS: 5427
+SPS: 5426
+global_step=157588, episodic_return=[500.], delay=3
+SPS: 5425
+SPS: 5424
+SPS: 5423
+SPS: 5422
+SPS: 5421
+global_step=158088, episodic_return=[500.], delay=5
+SPS: 5420
+SPS: 5419
+SPS: 5418
+SPS: 5417
+SPS: 5415
+global_step=158588, episodic_return=[500.], delay=3
+SPS: 5414
+SPS: 5413
+SPS: 5412
+SPS: 5411
+SPS: 5410
+global_step=159088, episodic_return=[500.], delay=3
+SPS: 5409
+SPS: 5408
+SPS: 5407
+SPS: 5406
+SPS: 5406
+global_step=159588, episodic_return=[500.], delay=5
+SPS: 5405
+SPS: 5404
+SPS: 5403
+SPS: 5403
+SPS: 5402
+global_step=160088, episodic_return=[500.], delay=3
+SPS: 5401
+SPS: 5400
+SPS: 5399
+SPS: 5398
+SPS: 5397
+global_step=160588, episodic_return=[500.], delay=3
+SPS: 5396
+SPS: 5396
+SPS: 5393
+SPS: 5391
+SPS: 5389
+global_step=161088, episodic_return=[500.], delay=3
+SPS: 5388
+SPS: 5387
+SPS: 5386
+SPS: 5385
+SPS: 5384
+global_step=161588, episodic_return=[500.], delay=1
+SPS: 5383
+SPS: 5382
+SPS: 5375
+SPS: 5367
+SPS: 5363
+global_step=162088, episodic_return=[500.], delay=3
+SPS: 5363
+SPS: 5362
+SPS: 5360
+SPS: 5359
+SPS: 5359
+global_step=162588, episodic_return=[500.], delay=3
+SPS: 5358
+SPS: 5357
+SPS: 5356
+SPS: 5355
+SPS: 5355
+global_step=163088, episodic_return=[500.], delay=3
+SPS: 5354
+SPS: 5353
+SPS: 5352
+SPS: 5352
+SPS: 5351
+global_step=163588, episodic_return=[500.], delay=3
+SPS: 5350
+SPS: 5350
+SPS: 5349
+SPS: 5348
+SPS: 5347
+global_step=164088, episodic_return=[500.], delay=3
+SPS: 5346
+SPS: 5346
+SPS: 5345
+SPS: 5344
+SPS: 5344
+global_step=164588, episodic_return=[500.], delay=3
+SPS: 5342
+SPS: 5341
+SPS: 5340
+SPS: 5339
+SPS: 5338
+global_step=165088, episodic_return=[500.], delay=5
+SPS: 5337
+SPS: 5336
+SPS: 5335
+SPS: 5334
+SPS: 5332
+global_step=165588, episodic_return=[500.], delay=3
+SPS: 5329
+SPS: 5328
+SPS: 5327
+SPS: 5325
+SPS: 5324
+global_step=166088, episodic_return=[500.], delay=3
+SPS: 5322
+SPS: 5321
+SPS: 5320
+SPS: 5319
+SPS: 5318
+global_step=166588, episodic_return=[500.], delay=5
+SPS: 5317
+SPS: 5316
+SPS: 5316
+SPS: 5315
+SPS: 5314
+global_step=167088, episodic_return=[500.], delay=3
+SPS: 5314
+SPS: 5313
+SPS: 5312
+SPS: 5312
+SPS: 5311
+global_step=167588, episodic_return=[500.], delay=1
+SPS: 5310
+SPS: 5310
+SPS: 5309
+SPS: 5308
+SPS: 5308
+global_step=168088, episodic_return=[500.], delay=5
+SPS: 5307
+SPS: 5306
+SPS: 5306
+SPS: 5305
+SPS: 5305
+global_step=168588, episodic_return=[500.], delay=1
+SPS: 5304
+SPS: 5303
+SPS: 5302
+SPS: 5302
+SPS: 5301
+global_step=169088, episodic_return=[500.], delay=3
+SPS: 5300
+SPS: 5300
+SPS: 5299
+SPS: 5299
+SPS: 5298
+global_step=169588, episodic_return=[500.], delay=3
+SPS: 5297
+SPS: 5297
+SPS: 5296
+SPS: 5295
+SPS: 5295
+global_step=170088, episodic_return=[500.], delay=1
+SPS: 5294
+SPS: 5293
+SPS: 5293
+SPS: 5292
+SPS: 5291
+global_step=170588, episodic_return=[500.], delay=3
+SPS: 5291
+SPS: 5290
+SPS: 5289
+SPS: 5289
+SPS: 5288
+global_step=171088, episodic_return=[500.], delay=1
+SPS: 5287
+SPS: 5287
+SPS: 5286
+SPS: 5286
+SPS: 5285
+global_step=171588, episodic_return=[500.], delay=3
+SPS: 5284
+SPS: 5284
+SPS: 5283
+SPS: 5282
+SPS: 5282
+global_step=172088, episodic_return=[500.], delay=5
+SPS: 5278
+SPS: 5277
+SPS: 5276
+SPS: 5275
+SPS: 5275
+global_step=172588, episodic_return=[500.], delay=3
+SPS: 5274
+SPS: 5274
+SPS: 5273
+SPS: 5272
+SPS: 5272
+global_step=173088, episodic_return=[500.], delay=3
+SPS: 5271
+SPS: 5271
+SPS: 5270
+SPS: 5270
+SPS: 5269
+global_step=173588, episodic_return=[500.], delay=3
+SPS: 5269
+SPS: 5268
+SPS: 5268
+SPS: 5267
+SPS: 5267
+global_step=174088, episodic_return=[500.], delay=3
+SPS: 5266
+SPS: 5266
+SPS: 5265
+SPS: 5265
+SPS: 5264
+global_step=174588, episodic_return=[500.], delay=1
+SPS: 5264
+SPS: 5263
+SPS: 5262
+SPS: 5262
+SPS: 5262
+global_step=175088, episodic_return=[500.], delay=5
+SPS: 5261
+SPS: 5261
+SPS: 5260
+SPS: 5259
+SPS: 5259
+global_step=175588, episodic_return=[500.], delay=5
+SPS: 5258
+SPS: 5258
+SPS: 5257
+SPS: 5257
+SPS: 5256
+global_step=176088, episodic_return=[500.], delay=3
+SPS: 5256
+SPS: 5255
+SPS: 5255
+SPS: 5255
+SPS: 5254
+global_step=176588, episodic_return=[500.], delay=1
+SPS: 5254
+SPS: 5253
+SPS: 5253
+SPS: 5252
+SPS: 5252
+global_step=177088, episodic_return=[500.], delay=1
+SPS: 5251
+SPS: 5251
+SPS: 5250
+SPS: 5250
+SPS: 5249
+global_step=177588, episodic_return=[500.], delay=5
+SPS: 5249
+SPS: 5248
+SPS: 5248
+SPS: 5247
+SPS: 5247
+global_step=178088, episodic_return=[500.], delay=1
+SPS: 5246
+SPS: 5246
+SPS: 5246
+SPS: 5245
+SPS: 5245
+global_step=178588, episodic_return=[500.], delay=5
+SPS: 5244
+SPS: 5244
+SPS: 5243
+SPS: 5243
+SPS: 5243
+global_step=179088, episodic_return=[500.], delay=3
+SPS: 5242
+SPS: 5242
+SPS: 5241
+SPS: 5241
+SPS: 5240
+global_step=179588, episodic_return=[500.], delay=3
+SPS: 5240
+SPS: 5239
+SPS: 5239
+SPS: 5238
+SPS: 5238
+global_step=180088, episodic_return=[500.], delay=3
+SPS: 5238
+SPS: 5237
+SPS: 5237
+SPS: 5236
+SPS: 5236
+global_step=180588, episodic_return=[500.], delay=1
+SPS: 5235
+SPS: 5235
+SPS: 5234
+SPS: 5234
+SPS: 5233
+global_step=181088, episodic_return=[500.], delay=3
+SPS: 5233
+SPS: 5232
+SPS: 5232
+SPS: 5232
+SPS: 5231
+global_step=181588, episodic_return=[500.], delay=1
+SPS: 5227
+SPS: 5227
+SPS: 5227
+SPS: 5226
+SPS: 5226
+global_step=182088, episodic_return=[500.], delay=3
+SPS: 5226
+SPS: 5225
+SPS: 5225
+SPS: 5225
+SPS: 5224
+global_step=182588, episodic_return=[500.], delay=5
+SPS: 5224
+SPS: 5223
+SPS: 5223
+SPS: 5223
+SPS: 5222
+global_step=183088, episodic_return=[500.], delay=1
+SPS: 5222
+SPS: 5221
+SPS: 5221
+SPS: 5221
+SPS: 5220
+global_step=183588, episodic_return=[500.], delay=3
+SPS: 5220
+SPS: 5220
+SPS: 5219
+SPS: 5219
+SPS: 5219
+global_step=184088, episodic_return=[500.], delay=3
+SPS: 5218
+SPS: 5218
+SPS: 5217
+SPS: 5217
+SPS: 5217
+global_step=184588, episodic_return=[500.], delay=3
+SPS: 5216
+SPS: 5216
+SPS: 5215
+SPS: 5215
+SPS: 5215
+global_step=185088, episodic_return=[500.], delay=3
+SPS: 5214
+SPS: 5214
+SPS: 5214
+SPS: 5213
+SPS: 5213
+global_step=185588, episodic_return=[500.], delay=3
+SPS: 5212
+SPS: 5212
+SPS: 5212
+SPS: 5211
+SPS: 5211
+global_step=186088, episodic_return=[500.], delay=3
+SPS: 5211
+SPS: 5210
+SPS: 5210
+SPS: 5210
+SPS: 5209
+global_step=186588, episodic_return=[500.], delay=5
+SPS: 5209
+SPS: 5209
+SPS: 5208
+SPS: 5208
+SPS: 5208
+global_step=187088, episodic_return=[500.], delay=5
+SPS: 5207
+SPS: 5207
+SPS: 5206
+SPS: 5206
+SPS: 5206
+global_step=187588, episodic_return=[500.], delay=1
+SPS: 5205
+SPS: 5204
+SPS: 5204
+SPS: 5204
+SPS: 5203
+global_step=188088, episodic_return=[500.], delay=3
+SPS: 5203
+SPS: 5203
+SPS: 5202
+SPS: 5202
+SPS: 5202
+global_step=188588, episodic_return=[500.], delay=3
+SPS: 5201
+SPS: 5201
+SPS: 5200
+SPS: 5200
+SPS: 5200
+global_step=189088, episodic_return=[500.], delay=3
+SPS: 5199
+SPS: 5199
+SPS: 5198
+SPS: 5198
+SPS: 5198
+global_step=189588, episodic_return=[500.], delay=1
+SPS: 5197
+SPS: 5197
+SPS: 5197
+SPS: 5196
+SPS: 5196
+global_step=190088, episodic_return=[500.], delay=1
+SPS: 5196
+SPS: 5195
+SPS: 5195
+SPS: 5195
+SPS: 5195
+global_step=190588, episodic_return=[500.], delay=3
+SPS: 5194
+SPS: 5194
+SPS: 5194
+SPS: 5193
+SPS: 5193
+global_step=191088, episodic_return=[500.], delay=3
+SPS: 5193
+SPS: 5192
+SPS: 5192
+SPS: 5192
+SPS: 5192
+global_step=191588, episodic_return=[500.], delay=5
+SPS: 5191
+SPS: 5191
+SPS: 5190
+SPS: 5190
+SPS: 5190
+global_step=192088, episodic_return=[500.], delay=3
+SPS: 5189
+SPS: 5189
+SPS: 5189
+SPS: 5188
+SPS: 5188
+global_step=192588, episodic_return=[500.], delay=3
+SPS: 5188
+SPS: 5187
+SPS: 5187
+SPS: 5187
+SPS: 5187
+global_step=193088, episodic_return=[500.], delay=3
+SPS: 5187
+SPS: 5186
+SPS: 5186
+SPS: 5186
+SPS: 5185
+global_step=193588, episodic_return=[500.], delay=3
+SPS: 5185
+SPS: 5185
+SPS: 5184
+SPS: 5184
+SPS: 5184
+global_step=194088, episodic_return=[500.], delay=3
+SPS: 5184
+SPS: 5183
+SPS: 5183
+SPS: 5183
+SPS: 5183
+global_step=194588, episodic_return=[500.], delay=5
+SPS: 5182
+SPS: 5182
+SPS: 5182
+SPS: 5182
+SPS: 5181
+global_step=195088, episodic_return=[500.], delay=5
+SPS: 5181
+SPS: 5181
+SPS: 5180
+SPS: 5180
+SPS: 5180
+global_step=195588, episodic_return=[500.], delay=3
+SPS: 5180
+SPS: 5179
+SPS: 5179
+SPS: 5179
+SPS: 5179
+global_step=196088, episodic_return=[500.], delay=3
+SPS: 5178
+SPS: 5178
+SPS: 5178
+SPS: 5178
+SPS: 5177
+global_step=196588, episodic_return=[500.], delay=3
+SPS: 5177
+SPS: 5176
+SPS: 5176
+SPS: 5175
+SPS: 5175
+global_step=197088, episodic_return=[500.], delay=1
+SPS: 5174
+SPS: 5174
+SPS: 5174
+SPS: 5173
+SPS: 5173
+global_step=197588, episodic_return=[500.], delay=5
+SPS: 5172
+SPS: 5172
+SPS: 5172
+SPS: 5172
+SPS: 5172
+global_step=198088, episodic_return=[500.], delay=5
+SPS: 5171
+SPS: 5171
+SPS: 5171
+SPS: 5170
+SPS: 5170
+global_step=198588, episodic_return=[500.], delay=1
+SPS: 5170
+SPS: 5169
+SPS: 5169
+SPS: 5169
+SPS: 5169
+global_step=199061, episodic_return=[473.], delay=5
+SPS: 5168
+SPS: 5168
+SPS: 5168
+SPS: 5167
+SPS: 5167
+global_step=199561, episodic_return=[500.], delay=5
+SPS: 5167
+SPS: 5167
+SPS: 5166
+SPS: 5166
+
+========== ACTUAL TRAINING DELAY DISTRIBUTION ==========
+Delay 0: 0 steps, 0.00%, 0 completed episodes
+Delay 1: 51719 steps, 25.86%, 510 completed episodes
+Delay 2: 0 steps, 0.00%, 0 completed episodes
+Delay 3: 103089 steps, 51.54%, 1010 completed episodes
+Delay 4: 0 steps, 0.00%, 0 completed episodes
+Delay 5: 45192 steps, 22.60%, 502 completed episodes
+Delay 6: 0 steps, 0.00%, 0 completed episodes
+Delay 7: 0 steps, 0.00%, 0 completed episodes
+Delay 8: 0 steps, 0.00%, 0 completed episodes
+
+Actual mean delay: 2.9347 steps
+Actual delay variance: 1.9340
+Training time: 38.71 seconds
+Model saved to runs/CartPole-v1__pilot_wide__1__1796939714/pilot_wide.cleanrl_model
+
+Training completed successfully.

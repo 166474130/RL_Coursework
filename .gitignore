@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+
+# IDE
+.vscode/
+
+# TensorBoard event files
+*.tfevents.*
+
+# Temporary root-level experiment logs
+/runs/
+
+# Video files
+*.mp4

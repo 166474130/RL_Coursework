@@ -1,0 +1,37 @@
+{
+    "exp_name": "pilot_fixed",
+    "seed": 1,
+    "torch_deterministic": true,
+    "cuda": false,
+    "track": false,
+    "wandb_project_name": "cleanRL",
+    "wandb_entity": null,
+    "capture_video": false,
+    "save_model": true,
+    "upload_model": false,
+    "hf_entity": "",
+    "delay_group": "fixed",
+    "max_delay": 8,
+    "env_id": "CartPole-v1",
+    "total_timesteps": 200000,
+    "learning_rate": 0.00025,
+    "num_envs": 1,
+    "buffer_size": 10000,
+    "gamma": 0.99,
+    "tau": 1.0,
+    "target_network_frequency": 500,
+    "batch_size": 128,
+    "start_e": 1.0,
+    "end_e": 0.05,
+    "exploration_fraction": 0.5,
+    "learning_starts": 10000,
+    "train_frequency": 10,
+    "delay_distribution": {
+        "delays": [
+            3
+        ],
+        "probabilities": [
+            1.0
+        ]
+    }
+}

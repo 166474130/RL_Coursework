@@ -1,0 +1,31 @@
+{
+    "delay_group": "wide",
+    "seed": 14,
+    "total_timesteps": 500000,
+    "completed_episodes": 4252,
+    "actual_mean_delay_steps": 2.87452,
+    "actual_delay_variance": 2.0502387696,
+    "training_duration_s": 100.34249806404114,
+    "delay_step_counts": [
+        0,
+        144809,
+        0,
+        241752,
+        0,
+        113439,
+        0,
+        0,
+        0
+    ],
+    "delay_episode_counts": [
+        0,
+        1113,
+        0,
+        2120,
+        0,
+        1019,
+        0,
+        0,
+        0
+    ]
+}
